@@ -1,0 +1,31 @@
+/*
+  Urutan lapisan CSS:
+  - theme      : token Tailwind
+  - base       : gaya web ini (global.css)
+  - utilities  : kelas Tailwind (dipakai komponen shadcn / 21st.dev di src/components/ui)
+  Preflight Tailwind sengaja TIDAK dipakai supaya gaya web yang sudah ada tidak ter-reset.
+*/
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import './global.css' layer(base);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@import 'tw-animate-css';
+@source '../components/ui';
+
+/* "dark:" Tailwind mengikuti tema web (data-theme) */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* nama warna shadcn → warna tema web ini */
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-card: var(--card);
+  --color-card-foreground: var(--fg);
+  --color-muted: var(--bg-2);
+  --color-muted-foreground: var(--muted);
+  --color-border: var(--line-2);
+  --color-ring: var(--accent);
+  --color-primary: var(--accent);
+  --color-primary-foreground: var(--accent-ink);
+  --color-chart-2: var(--accent);
+}

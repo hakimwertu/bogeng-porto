@@ -1,0 +1,738 @@
+{
+  "projects": [
+    {
+      "id": "seed-aspripay",
+      "slug": "aspripay",
+      "title": "AspriPay",
+      "description": "Dompet digital untuk bayar tagihan, isi ulang, dan kirim uang. Saya merancang ulang seluruh tampilan aplikasinya, membuat 128 ikon 3D, dan membangun frontend web AspriPay.",
+      "date": "2026-11-09",
+      "tags": [
+        "Proyek nyata",
+        "UI/UX",
+        "Frontend web",
+        "Ikon 3D"
+      ],
+      "kind": "static",
+      "url": "/cases/aspripay/index.html",
+      "thumb_url": "/media/thumbs/aspripay.webp",
+      "featured": true,
+      "sort": 1,
+      "team": "Magang di PT Teknologi Asianta Group",
+      "mentor": "Pembimbing: Reynaldi Aznan (Kepala IT) · Manager: Budi Nuari Perdana, S.E.",
+      "flow": [
+        "Buka & masuk",
+        "Pilih layanan, misal token PLN",
+        "Isi nomor & nominal",
+        "Konfirmasi pakai PIN",
+        "Struk tersimpan"
+      ],
+      "group": "magang",
+      "when": "Magang 2026",
+      "role": "UI/UX designer aplikasi · frontend developer web AspriPay",
+      "tools": "Figma · AI untuk ikon 3D & prototipe · HTML/CSS/JS"
+    },
+    {
+      "id": "seed-myaspri-mitra",
+      "slug": "myaspri-mitra",
+      "title": "MyAspri Mitra",
+      "description": "Aplikasi kerja untuk mitra MyAspri, dari menerima tawaran pesanan sampai penghasilan cair. Saya merancang alurnya, 524 layar terang dan gelap, serta 94 ikon 3D.",
+      "date": "2026-11-09",
+      "tags": [
+        "Proyek nyata",
+        "UI/UX",
+        "Ikon 3D",
+        "Mobile"
+      ],
+      "kind": "static",
+      "url": "/cases/myaspri-mitra/index.html",
+      "thumb_url": "/media/thumbs/myaspri-mitra.webp",
+      "featured": true,
+      "sort": 2,
+      "team": "Magang di PT Teknologi Asianta Group",
+      "mentor": "Pembimbing: Reynaldi Aznan (Kepala IT) · Manager: Budi Nuari Perdana, S.E.",
+      "flow": [
+        "Tawaran pesanan masuk",
+        "Terima & berangkat",
+        "Kerjakan di lokasi",
+        "Pesanan selesai",
+        "Penghasilan cair"
+      ],
+      "group": "magang",
+      "when": "Magang 2026",
+      "role": "UI/UX designer: alur, layar, dan ikon 3D",
+      "tools": "Figma · AI untuk ikon 3D & prototipe"
+    },
+    {
+      "id": "seed-toko-alkes",
+      "slug": "toko-alkes",
+      "title": "Toko Alkes",
+      "description": "Toko alat kesehatan dengan tiga pintu yang memakai data sama: aplikasi pelanggan, web e-commerce, dan back-office staf. Saya merancang alur baru, desain aplikasi dan web, termasuk versi web yang sebelumnya belum ada, plus 118 ikon 3D.",
+      "date": "2026-11-11",
+      "tags": [
+        "Proyek nyata",
+        "UI/UX",
+        "Ikon 3D",
+        "Mobile & Web"
+      ],
+      "kind": "static",
+      "url": "/cases/toko-alkes/index.html",
+      "thumb_url": "/media/thumbs/toko-alkes.webp",
+      "featured": true,
+      "sort": 3,
+      "team": "Magang di PT Teknologi Asianta Group",
+      "mentor": "Pembimbing: Reynaldi Aznan (Kepala IT) · Manager: Budi Nuari Perdana, S.E.",
+      "flow": [
+        "Cari alat & cek izin edar",
+        "Pilih varian / harga grosir",
+        "Voucher & faktur pajak",
+        "Bayar & lacak paket",
+        "Staf proses di back-office"
+      ],
+      "group": "magang",
+      "when": "Magang 2026",
+      "role": "UI/UX designer: alur, desain aplikasi, web, dan back-office, ikon 3D",
+      "tools": "Figma · AI untuk ikon 3D & prototipe"
+    },
+    {
+      "id": "seed-ilg-driver",
+      "slug": "ilg-driver",
+      "title": "ILG Driver",
+      "description": "Aplikasi kerja harian driver penjemput limbah B3. Saya merombak total tampilannya dengan alur yang tetap sama, supaya driver tidak perlu belajar ulang.",
+      "date": "2026-11-09",
+      "tags": [
+        "Proyek nyata",
+        "UI/UX",
+        "Ikon 3D",
+        "Mobile"
+      ],
+      "kind": "static",
+      "url": "/cases/ilg-driver/index.html",
+      "thumb_url": "/media/thumbs/ilg-driver.webp",
+      "featured": true,
+      "sort": 4,
+      "team": "Magang di PT Teknologi Asianta Group",
+      "mentor": "Pembimbing: Reynaldi Aznan (Kepala IT) · Manager: Budi Nuari Perdana, S.E.",
+      "flow": [
+        "Login driver",
+        "Pilih wilayah & customer",
+        "Cek detail & navigasi",
+        "Isi form + foto watermark",
+        "Terkirim dengan GPS asli"
+      ],
+      "group": "magang",
+      "when": "Magang 2026",
+      "role": "UI/UX designer: redesain layar dan 43 ikon 3D",
+      "tools": "Figma · AI untuk ikon 3D & prototipe"
+    },
+    {
+      "id": "seed-myaspri-customer",
+      "slug": "myaspri-customer",
+      "title": "MyAspri Customer",
+      "description": "Aplikasi untuk memesan 14 jasa rumah tangga, dari cuci setrika sampai bodyguard. Saya merancang alur pemesanan dan 502 layarnya dalam satu design system.",
+      "date": "2026-11-09",
+      "tags": [
+        "Proyek nyata",
+        "UI/UX",
+        "Mobile",
+        "Design System"
+      ],
+      "kind": "static",
+      "url": "/cases/myaspri-customer/index.html",
+      "thumb_url": "/media/thumbs/myaspri-customer.webp",
+      "featured": true,
+      "sort": 5,
+      "team": "Magang di PT Teknologi Asianta Group",
+      "mentor": "Pembimbing: Reynaldi Aznan (Kepala IT) · Manager: Budi Nuari Perdana, S.E.",
+      "flow": [
+        "Masuk",
+        "Pilih layanan & kategori",
+        "Atur jadwal & mitra",
+        "Lihat biaya & bayar",
+        "Lacak mitra di peta"
+      ],
+      "group": "magang",
+      "when": "Magang 2026",
+      "role": "UI/UX designer: alur, layar, dan design system",
+      "tools": "Figma · AI untuk prototipe"
+    },
+    {
+      "id": "seed-siaga-bencana",
+      "slug": "siaga-bencana",
+      "title": "Siaga Bencana",
+      "description": "Aplikasi Android untuk warga Pekanbaru melaporkan banjir dan pohon tumbang lewat foto dan titik GPS, melihat peta titik rawan, dan menghubungi kontak darurat.",
+      "date": "2026-07-21",
+      "tags": [
+        "Android",
+        "Kotlin",
+        "Firebase",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/siaga-bencana/index.html",
+      "thumb_url": "/media/thumbs/siaga-bencana.webp",
+      "featured": true,
+      "sort": 6,
+      "team": "Lukmanul Hakim, Agnes Jesisca",
+      "mentor": "Shumaya Resty Ramadhani, S.S.T., M.Sc. · AIL/PLP Irgi Yoga Pangestu, S.Tr.Kom.",
+      "flow": [
+        "Login warga",
+        "Foto kejadian",
+        "Isi tinggi genangan",
+        "Lokasi GPS otomatis",
+        "Muncul di peta rawan"
+      ],
+      "group": "unggulan",
+      "when": "Semester 4",
+      "role": "Android developer: peta, prosedur, kontak darurat, profil, dan Firebase",
+      "tools": "Kotlin · Android Studio · Firebase"
+    },
+    {
+      "id": "seed-bogeng-coffee",
+      "slug": "bogeng-coffee-shop",
+      "title": "Bogeng Coffee Shop",
+      "description": "Aplikasi kasir kafe yang saya bangun sendiri dari nol sampai live di Vercel: pilih menu, proses pesanan, dan cetak struk.",
+      "date": "",
+      "tags": [
+        "Web",
+        "Frontend",
+        "React",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/bogeng-coffee/index.html",
+      "thumb_url": "/media/thumbs/bogeng-coffee.webp",
+      "featured": true,
+      "sort": 7,
+      "team": "Individu",
+      "mentor": "Fikri Muhaffizh Imani, S.Kom., M.Tr.Kom. · asisten Miftahul Huda, S.Tr.Kom.",
+      "flow": [
+        "Barista masuk",
+        "Pilih menu ke keranjang",
+        "Proses & cetak struk",
+        "Owner kelola menu & laporan"
+      ],
+      "group": "unggulan",
+      "when": "Semester 4",
+      "role": "Frontend developer, dari desain sampai deploy",
+      "tools": "React · Vite · shadcn/ui · Supabase · Vercel"
+    },
+    {
+      "id": "seed-bogeng-crm",
+      "slug": "bogeng-crm",
+      "title": "Bogeng Coffee CRM",
+      "description": "Aplikasi kasir yang saya kembangkan menjadi CRM: diskon dan poin otomatis, member naik level dari Reguler ke VIP, dan ulasan tampil setelah disetujui admin.",
+      "date": "",
+      "tags": [
+        "CRM",
+        "React",
+        "Supabase",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/bogeng-crm/index.html",
+      "thumb_url": "/media/thumbs/bogeng-crm.webp",
+      "featured": true,
+      "team": "Individu",
+      "mentor": "Mutia Sari Zulvi, S.S.T., M.M.S.I.",
+      "sort": 8,
+      "flow": [
+        "Kasir catat transaksi",
+        "Diskon & poin otomatis",
+        "Member naik level",
+        "Ulasan dimoderasi admin",
+        "Tampil di landing page"
+      ],
+      "group": "lainnya",
+      "when": "Semester 4",
+      "role": "Frontend dan logika CRM (poin, level member, moderasi ulasan)",
+      "tools": "React · Supabase"
+    },
+    {
+      "id": "seed-ecopack-ai",
+      "slug": "ecopack-ai",
+      "title": "EcoPack AI",
+      "description": "Model CNN yang memilah kemasan minuman (botol, kaca, kaleng, karton) dari foto dengan akurasi 80%, lengkap dengan dashboard untuk mencobanya.",
+      "date": "2026-07-09",
+      "tags": [
+        "Data Mining",
+        "Deep Learning",
+        "Python",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/ecopack-ai/index.html",
+      "thumb_url": "/media/thumbs/ecopack-ai.webp",
+      "featured": true,
+      "sort": 9,
+      "team": "Lukmanul Hakim, Wahyu Parningotan",
+      "mentor": "Warnia Nengsih, S.Kom., M.Kom. · PLP Tarisah Rahayu, S.Tr.Kom.",
+      "flow": [
+        "Upload foto kemasan",
+        "Kirim ke backend Flask",
+        "Model CNN menebak",
+        "Label + tingkat yakin",
+        "Tersimpan di riwayat"
+      ],
+      "group": "lainnya",
+      "when": "Semester 4",
+      "role": "Model dan dashboard",
+      "tools": "Python · TensorFlow · Flask"
+    },
+    {
+      "id": "seed-coffee-insights",
+      "slug": "coffee-insights",
+      "title": "Coffee Shop Sales & Customer Insights",
+      "description": "Data penjualan kafe yang berantakan saya rapikan menjadi satu dashboard Power BI untuk melihat menu terlaris dan bulan yang sepi.",
+      "date": "",
+      "tags": [
+        "Data Viz",
+        "Power BI",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/coffee-insights/index.html",
+      "thumb_url": "/media/thumbs/coffee-insights.webp",
+      "featured": true,
+      "sort": 10,
+      "team": "Individu",
+      "mentor": "Muhammad Mahrus Zain, S.S.T., M.T.I. · AIL Nessa Chairani Bemin, S.S.T.",
+      "flow": [
+        "Cek 3 tabel mentah",
+        "Hapus data ganda",
+        "Rapikan format",
+        "Susun star schema",
+        "Dashboard & insight"
+      ],
+      "group": "lainnya",
+      "when": "Semester 4",
+      "role": "Pembersihan data, model data, dan dashboard",
+      "tools": "Power BI · Power Query · DAX"
+    },
+    {
+      "id": "seed-manpro-coffee",
+      "slug": "manpro-coffee",
+      "title": "Rencana Proyek Coffee Shop",
+      "description": "Perencanaan proyek aplikasi kafe sebelum dibangun: jadwal 18 minggu, risiko, kurva S, sampai analisis biaya-manfaat dengan ROI 56,6%.",
+      "date": "",
+      "tags": [
+        "Manajemen Proyek",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/manpro-coffee/index.html",
+      "thumb_url": "/media/thumbs/manpro-coffee.webp",
+      "featured": true,
+      "sort": 11,
+      "team": "Lukmanul Hakim (PM), Mhd Fauzan, Dika Sinambela",
+      "mentor": "Mardhiah Fadli, S.T., M.T. · Rufina Pramudita, S.S.T.",
+      "flow": [
+        "Project charter",
+        "Jadwal 18 minggu",
+        "Petakan risiko",
+        "Kurva S",
+        "Hitung ROI 56,6%"
+      ],
+      "group": "lainnya",
+      "when": "Semester 4",
+      "role": "Project manager",
+      "tools": "Microsoft Project · Excel · XMind"
+    },
+    {
+      "id": "seed-freshwrap",
+      "slug": "freshwrap",
+      "title": "FreshWrap",
+      "description": "Rencana bisnis paket bahan masak siap pakai untuk orang sibuk, divalidasi lewat survei lalu dihitung modal dan titik balik modalnya.",
+      "date": "",
+      "tags": [
+        "Kewirausahaan",
+        "Business Plan",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/freshwrap/index.html",
+      "thumb_url": "/media/thumbs/freshwrap.webp",
+      "featured": true,
+      "team": "Ridho Prasetyo (ketua), Lukmanul Hakim, Habib Syadira Akbar, Fakhran Ikbaar",
+      "mentor": "Roni Setia Nugraha, S.I.Kom., M.I.Kom.",
+      "sort": 12,
+      "flow": [
+        "Survei calon pembeli",
+        "Rancang paket meal kit",
+        "Patok harga Rp23.000",
+        "Hitung modal & BEP",
+        "Balik modal bulan ke-5"
+      ],
+      "group": "lainnya",
+      "when": "Semester 4",
+      "role": "Anggota tim kewirausahaan",
+      "tools": "Survei · analisis keuangan"
+    },
+    {
+      "id": "seed-eyeon",
+      "slug": "eyeon",
+      "title": "EyeOn",
+      "description": "Prototipe aplikasi untuk warga melaporkan jalan rusak cukup dengan foto, tandai lokasi, lalu kirim. Hasil uji kegunaannya SUS 83,75 (Excellent).",
+      "date": "",
+      "tags": [
+        "UI/UX",
+        "Mobile",
+        "Design Thinking",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/eyeon/index.html",
+      "thumb_url": "/media/thumbs/eyeon.webp",
+      "featured": true,
+      "sort": 13,
+      "team": "Arini Zahira Putri, Arya Pangestu, Lukmanul Hakim",
+      "mentor": "Indah Lestari, S.ST., M.T.",
+      "flow": [
+        "Wawancara warga",
+        "Rumuskan masalah",
+        "Sketsa ide",
+        "Prototipe: foto, lokasi, kirim",
+        "Uji SUS 83,75"
+      ],
+      "group": "unggulan",
+      "when": "Semester 3",
+      "role": "UI/UX designer bersama tim",
+      "tools": "Figma · Design Thinking"
+    },
+    {
+      "id": "seed-lapak-umkm",
+      "slug": "lapak-umkm",
+      "title": "UMKM Hub · Bina Desa",
+      "description": "Marketplace UMKM desa: daftar toko, katalog, keranjang, ulasan, sampai pembeli bisa membuka toko sendiri.",
+      "date": "",
+      "tags": [
+        "Web",
+        "Laravel",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/lapak-umkm/index.html",
+      "thumb_url": "/media/thumbs/lapak-umkm.webp",
+      "featured": true,
+      "team": "Lukmanul Hakim (halaman guest), Naufal Ferdiansyah (halaman admin)",
+      "sort": 14,
+      "mentor": "Muhammad Mahrus Zain, S.S.T., M.T.I. · asisten lab Hidayatul Mukmin",
+      "flow": [
+        "Jelajah toko & katalog",
+        "Daftar / masuk",
+        "Keranjang & ulasan",
+        "Buka toko sendiri",
+        "Kelola produk"
+      ],
+      "group": "lainnya",
+      "when": "Semester 3",
+      "role": "Halaman guest (panel admin dikerjakan Naufal Ferdiansyah)",
+      "tools": "Laravel 11 · MySQL"
+    },
+    {
+      "id": "seed-toko-buku",
+      "slug": "toko-buku",
+      "title": "SMART-PJ · Toko Buku Putri Jaya",
+      "description": "Aplikasi web pencatatan transaksi untuk toko buku depan kampus yang sebelumnya masih mencatat di buku, dengan tiga peran pengguna.",
+      "date": "2025-07",
+      "tags": [
+        "Web",
+        "CodeIgniter 4",
+        "Kuliah"
+      ],
+      "kind": "static",
+      "url": "/cases/toko-buku/index.html",
+      "thumb_url": "/media/thumbs/toko-buku.webp",
+      "featured": true,
+      "team": "Kelompok 1: Dika Sinambela, Erika Ardella, Lukmanul Hakim, Raisya Revalina Azani, Shofiyyah Lathifatuz Zahra",
+      "sort": 15,
+      "mentor": "Indah Lestari, S.ST., M.T. · AIL Mhd Anwar, S.Tr.Kom. · Dini Hidayatul Qudsi, S.S.T., M.I.T. · Dini Nurmalasari, S.T., M.T. · Mickel Fauzan Mendrofa, S.Tr.Kom.",
+      "flow": [
+        "Kasir catat transaksi",
+        "Data masuk database",
+        "Owner cek rekap harian",
+        "Akumulasi bulanan",
+        "Logout aman"
+      ],
+      "group": "lainnya",
+      "when": "Semester 2",
+      "role": "Dashboard owner: rekap harian, akumulasi bulanan, dan logout",
+      "tools": "CodeIgniter 4 · MySQL"
+    }
+  ],
+  "albums": [
+    {
+      "id": "seed-album-pondok",
+      "title": "Pondok",
+      "description": "Pondok Modern Al-Kautsar Pekanbaru (2018–2024): kepanitiaan, organisasi, kunjungan belajar, dan khataman.",
+      "date": "",
+      "cover_url": "/media/album/pondok-pg-kru.webp",
+      "sort": 1
+    },
+    {
+      "id": "seed-album-magang",
+      "title": "Magang",
+      "description": "Magang 24 Agustus – 24 Desember 2026: dua bulan di PT Indonesia Lestari Group, dua bulan di PT Teknologi Asianta Group.",
+      "date": "",
+      "cover_url": "/media/album/magang-potret.webp",
+      "sort": 2
+    },
+    {
+      "id": "seed-album-kampus",
+      "title": "Proyek Kampus",
+      "description": "Momen di balik proyek kuliah: presentasi EyeOn (semester 3) dan Siaga Bencana bareng Agnes Jesisca (semester 4).",
+      "date": "",
+      "cover_url": "/media/album/siaga-3.webp",
+      "sort": 3
+    },
+    {
+      "id": "seed-album-kegiatan",
+      "title": "Kegiatan",
+      "description": "Di luar kelas: PKM di Panti Asuhan Rumah Bahagia Pelita Kasih dan turnamen e-sport HIMASISTIFO bareng 2 SI E.",
+      "date": "",
+      "cover_url": "/media/album/pkm-3.webp",
+      "sort": 4
+    },
+    {
+      "id": "seed-album-sertifikat",
+      "title": "Sertifikat",
+      "description": "Sertifikat kursus dan pelatihan.",
+      "date": "",
+      "cover_url": "/media/album/sertifikat-powerbi.webp",
+      "sort": 5
+    }
+  ],
+  "photos": [
+    {
+      "id": "p-mg-1",
+      "album_id": "seed-album-magang",
+      "url": "/media/idcard-asianta.webp",
+      "caption": "ID card magang PT Teknologi Asianta Group.",
+      "date": "",
+      "sort": 5
+    },
+    {
+      "id": "p-sb-1",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/siaga-3.webp",
+      "caption": "Aplikasinya jalan di ponsel, kodenya di laptop.",
+      "date": "2026-07-21",
+      "sort": 1
+    },
+    {
+      "id": "p-sb-2",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/siaga-1.webp",
+      "caption": "Beranda Siaga Bencana di ponsel Android.",
+      "date": "2026-07-21",
+      "sort": 2
+    },
+    {
+      "id": "p-sb-3",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/siaga-2.webp",
+      "caption": "Selesai juga!",
+      "date": "2026-07-21",
+      "sort": 3
+    },
+    {
+      "id": "p-sb-4",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/siaga-4.webp",
+      "caption": "Lukmanul Hakim & Agnes Jesisca di kampus.",
+      "date": "2026-07-21",
+      "sort": 4
+    },
+    {
+      "id": "p-eo-1",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/eyeon-presentasi.webp",
+      "caption": "Presentasi prototipe EyeOn (semester 3).",
+      "date": "",
+      "sort": 0
+    },
+    {
+      "id": "p-pkm-1",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/pkm-1.webp",
+      "caption": "PKM · Membagikan celengan kreatif dan perlengkapan melukis.",
+      "date": "",
+      "sort": 1
+    },
+    {
+      "id": "p-pkm-2",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/pkm-3.webp",
+      "caption": "PKM · Bersama anak-anak dan pengurus panti.",
+      "date": "",
+      "sort": 2
+    },
+    {
+      "id": "p-pkm-3",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/pkm-2.webp",
+      "caption": "PKM · Tim Askara di halaman panti.",
+      "date": "",
+      "sort": 3
+    },
+    {
+      "id": "p-pkm-4",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/pkm-4.webp",
+      "caption": "PKM · Foto bersama setelah kegiatan.",
+      "date": "",
+      "sort": 4
+    },
+    {
+      "id": "p-esp-1",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/esport-poster.webp",
+      "caption": "E-sport · Pengumuman runner up dari HIMASISTIFO.",
+      "date": "",
+      "sort": 5
+    },
+    {
+      "id": "p-esp-2",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/esport-sertifikat.webp",
+      "caption": "E-sport · Tim 2 SI E dengan sertifikat.",
+      "date": "",
+      "sort": 6
+    },
+    {
+      "id": "p-esp-3",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/esport-tim.webp",
+      "caption": "E-sport · Poster tim SUPERSIE: one team, one mission, one champion.",
+      "date": "",
+      "sort": 7
+    },
+    {
+      "id": "p-esp-4",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/esport-kelas.webp",
+      "caption": "E-sport · Nonton dan dukung bareng teman sekelas.",
+      "date": "",
+      "sort": 8
+    },
+    {
+      "id": "p-cert-1",
+      "album_id": "seed-album-sertifikat",
+      "url": "/media/album/sertifikat-powerbi.webp",
+      "caption": "Power BI for Beginners, Simplilearn SkillUp (kode 10456407).",
+      "date": "2026-07-11",
+      "sort": 1
+    },
+    {
+      "id": "p-pd-0",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-pg-kru.webp",
+      "caption": "Bersama kru Panggung Gembira.",
+      "date": "2023-09",
+      "sort": 2
+    },
+    {
+      "id": "p-pd-1",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-pg-panggung.webp",
+      "caption": "Pentas Panggung Gembira angkatan 636 “Eternity”.",
+      "date": "2023-09",
+      "sort": 1
+    },
+    {
+      "id": "p-pd-2",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-pg-foto.webp",
+      "caption": "Foto bersama satu angkatan seusai Panggung Gembira.",
+      "date": "2023-09",
+      "sort": 3
+    },
+    {
+      "id": "p-pd-3",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-pelantikan-1.webp",
+      "caption": "Panitia Public Speaking Contest 434.",
+      "date": "",
+      "sort": 4
+    },
+    {
+      "id": "p-pd-4",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-pelantikan-2.webp",
+      "caption": "Panitia Public Speaking Contest 434, foto bersama.",
+      "date": "",
+      "sort": 5
+    },
+    {
+      "id": "p-pd-5",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-angkatan.webp",
+      "caption": "Pengurus Divisi Kesehatan OPPM.",
+      "date": "",
+      "sort": 6
+    },
+    {
+      "id": "p-pd-7",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-khataman.webp",
+      "caption": "Resepsi khataman santri akhir.",
+      "date": "",
+      "sort": 10
+    },
+    {
+      "id": "p-mgx-8",
+      "album_id": "seed-album-magang",
+      "url": "/media/album/magang-tag-kantor.webp",
+      "caption": "Ruang kerja di PT Teknologi Asianta Group.",
+      "date": "",
+      "sort": 3
+    },
+    {
+      "id": "p-mgx-11",
+      "album_id": "seed-album-magang",
+      "url": "/media/album/magang-ilg-meeting.webp",
+      "caption": "Pertemuan bersama tim di PT Indonesia Lestari Group.",
+      "date": "",
+      "sort": 2
+    },
+    {
+      "id": "p-mgx-12",
+      "album_id": "seed-album-magang",
+      "url": "/media/album/magang-ilg-tim.webp",
+      "caption": "Bersama tim PT Indonesia Lestari Group.",
+      "date": "",
+      "sort": 1
+    },
+    {
+      "id": "p-mgx-13",
+      "album_id": "seed-album-magang",
+      "url": "/media/album/magang-potret.webp",
+      "caption": "Seragam magang PT Teknologi Asianta Group.",
+      "date": "",
+      "sort": 4
+    },
+    {
+      "id": "p-pd2-pondok-asrama",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-asrama.webp",
+      "caption": "Pengurus asrama santri.",
+      "date": "",
+      "sort": 7
+    },
+    {
+      "id": "p-pd2-pondok-kunjungan-1",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-kunjungan-1.webp",
+      "caption": "Kunjungan belajar santri MA Al-Kautsar ke Rotte Bakery.",
+      "date": "",
+      "sort": 8
+    },
+    {
+      "id": "p-pd2-pondok-kunjungan-2",
+      "album_id": "seed-album-pondok",
+      "url": "/media/album/pondok-kunjungan-2.webp",
+      "caption": "Kunjungan belajar ke Rotte Bakery, foto bersama rombongan.",
+      "date": "",
+      "sort": 9
+    }
+  ]
+}
