@@ -49,6 +49,7 @@ export default function Nav() {
   const [theme, toggleTheme] = useTheme();
   const [open, setOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
+  const [solid, setSolid] = useState(false);
   const loc = useLocation();
   const go = useNavigate();
   const tight = useMedia('(max-width: 1220px)');
@@ -63,6 +64,7 @@ export default function Nav() {
     const fn = () => {
       const y = scrollY;
       setHidden(y > 140 && y > last);
+      setSolid(y > 40); // begitu menggulir, header diberi latar padat supaya tidak menimpa teks
       last = y;
     };
     addEventListener('scroll', fn, { passive: true });
@@ -86,7 +88,7 @@ export default function Nav() {
 
   return (
     <>
-      <header className={`nav ${hidden && !open ? 'is-hidden' : ''}`}>
+      <header className={`nav ${hidden && !open ? 'is-hidden' : ''} ${solid ? 'is-solid' : ''}`}>
         <Link to="/" className="nav-logo" data-cursor="Home" onClick={() => sfx.click()}>
           <span className="serif">{site.nickname}</span>
           <sup>®</sup>

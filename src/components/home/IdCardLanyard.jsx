@@ -39,10 +39,12 @@ export default function IdCardLanyard() {
     // titik tali; titik terakhir = penjepit kartu. Mulai dari atas (jatuh masuk)
     const pts = Array.from({ length: SEG + 1 }, (_, i) => {
       const a = anchor();
-      return { x: a.x + i * 4, y: a.y - (SEG - i) * 2 - (reduced ? -i * L : 260), px: a.x + i * 4, py: a.y - (SEG - i) * 2 - (reduced ? -i * L : 260) };
+      // jatuh dari ketinggian sedang (bukan 260px) supaya ayunan awal tidak liar
+      const drop = reduced ? -i * L : 110 - i * L * 0.6;
+      return { x: a.x + i * 2, y: a.y - (SEG - i) * 2 - drop, px: a.x + i * 2, py: a.y - (SEG - i) * 2 - drop };
     });
     // badan kartu: titik tengah-bawah kartu (memberi rotasi alami)
-    const body = { x: pts[SEG].x, y: pts[SEG].y + cardH() * 0.9, px: pts[SEG].x - 30, py: pts[SEG].y + cardH() * 0.9 };
+    const body = { x: pts[SEG].x, y: pts[SEG].y + cardH() * 0.9, px: pts[SEG].x - 7, py: pts[SEG].y + cardH() * 0.9 }; // dorongan awal kecil: ayun pelan, tidak terbalik
 
     let drag = null;
     let downAt = null;
@@ -51,6 +53,7 @@ export default function IdCardLanyard() {
     let flipTarget = 0;
     let raf;
     let last = performance.now();
+    const born = performance.now();
     let lastSwingSnd = 0;
 
     const toLocal = (e) => {
@@ -129,8 +132,10 @@ export default function IdCardLanyard() {
       // integrasi verlet
       const all = [...pts.slice(1), body];
       for (const p of all) {
-        const vx = (p.x - p.px) * 0.985;
-        const vy = (p.y - p.py) * 0.985;
+        // redaman lebih kuat di detik-detik awal supaya cepat tenang, lalu kembali normal
+        const damp = now - born < 1600 ? 0.955 : 0.982;
+        const vx = (p.x - p.px) * damp;
+        const vy = (p.y - p.py) * damp;
         p.px = p.x;
         p.py = p.y;
         p.x += vx;

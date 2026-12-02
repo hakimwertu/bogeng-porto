@@ -54,7 +54,7 @@ const LABELS = { front: 'Foto', back: 'Label belakang', close: 'Tutup', open: 'k
 
 const ROWS = [
   { key: 'pondok', eyebrow: 'Dinding kenangan · 01', heading: 'Pondok', caption: 'Enam tahun di Pondok Modern Al-Kautsar. Arahkan ke bingkai buat menyalakan lampunya, klik buat lihat ceritanya.', pick: (a) => /Pondok/i.test(a.role || '') },
-  { key: 'kegiatan', eyebrow: 'Dinding kenangan · 02', heading: 'Kegiatan', caption: 'PKM dan turnamen di luar kelas.', pick: (a) => ['PKM', 'Turnamen', 'Kegiatan'].includes(a.tag) && !/Pondok/i.test(a.role || '') },
+  { key: 'kegiatan', eyebrow: 'Dinding kenangan · 02', heading: 'Kegiatan', caption: 'PKM, WSBP, dan turnamen di luar kelas.', pick: (a) => ['PKM', 'Turnamen', 'Kegiatan'].includes(a.tag) && !/Pondok/i.test(a.role || '') },
   { key: 'kuliah', eyebrow: 'Dinding kenangan · 03', heading: 'Kuliah & sertifikat', caption: 'Satu bingkai bisa berisi beberapa foto, pilih lewat thumbnail setelah dibuka.', pick: (a) => ['Proyek kuliah', 'Sertifikat'].includes(a.tag) },
   { key: 'magang', eyebrow: 'Dinding kenangan · 04', heading: 'Magang', caption: 'Empat bulan: dua di PT Indonesia Lestari Group, dua di PT Teknologi Asianta Group.', pick: (a) => a.tag === 'Magang' },
 ];

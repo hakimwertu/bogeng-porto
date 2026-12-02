@@ -131,11 +131,24 @@ export const site = {
       d: 'Bagian dari Organisasi Pelajar Pondok Modern (OPPM) di divisi kesehatan: mengelola layanan kesehatan dan kebutuhan medis santri.', album: 'seed-album-pondok', photos: ['/media/album/pondok-angkatan.webp'],
     },
     {
+      tag: 'Kegiatan', when: 'Kuliah', title: 'WSBP: mind map bisnis Kelompok 5', short: 'WSBP',
+      role: 'Politeknik Caltex Riau · Kelompok 5',
+      d: 'Bersama Kelompok 5 menyusun mind map tentang bisnis dari nol: tiga jalan mendapatkan income (skill, money, time), langkah membangun bisnis, sampai pilihan menjual jasa atau produk. Hasilnya dipresentasikan di depan peserta lain.',
+      album: 'seed-album-kegiatan', photos: ['/media/album/wsbp-mindmap.webp'],
+    },
+    {
       tag: 'Proyek kuliah', when: 'Semester 3', title: 'Presentasi prototipe EyeOn', short: 'EyeOn',
       role: 'Desain Pengalaman Pengguna · Kelompok 11',
       d: 'Hari presentasi prototipe EyeOn di depan dosen dan teman sekelas. Dosen pengampu: Indah Lestari, S.ST., M.T.',
       people: ['Arini Zahira Putri', 'Arya Pangestu', 'Lukmanul Hakim'],
       project: 'eyeon', album: 'seed-album-kampus', photos: ['/media/album/eyeon-presentasi.webp'],
+    },
+    {
+      tag: 'Proyek kuliah', when: 'Semester 3', title: 'Menyelesaikan UMKM Hub Bina Desa', short: 'UMKM Hub',
+      role: 'Pemrograman Framework · bersama Naufal Ferdiansyah',
+      d: 'Dokumentasi setelah UMKM Hub selesai: sisi guest yang saya kerjakan dan panel admin dari rekan tim berjalan di satu database. Dosen: Muhammad Mahrus Zain, S.S.T., M.T.I. · asisten lab Hidayatul Mukmin.',
+      people: ['Lukmanul Hakim · halaman guest', 'Naufal Ferdiansyah · panel admin'],
+      project: 'lapak-umkm', album: 'seed-album-kampus', photos: ['/media/album/umkm-dokumentasi.webp'],
     },
     {
       tag: 'PKM', when: '2026', title: 'PKM Enabling Skill: Panti Asuhan Rumah Bahagia Pelita Kasih', short: 'PKM panti asuhan',
@@ -155,7 +168,14 @@ export const site = {
       role: 'Semester 4 · bersama Agnes Jesisca',
       d: 'Dua bulan ngoding berdua di Android Studio sampai aplikasinya berjalan di ponsel. Dosen: Shumaya Resty Ramadhani, S.S.T., M.Sc. · AIL/PLP: Irgi Yoga Pangestu, S.Tr.Kom.',
       people: ['Lukmanul Hakim', 'Agnes Jesisca'],
-      album: 'seed-album-kampus', project: 'siaga-bencana', photos: ['/media/album/siaga-3.webp', '/media/album/siaga-4.webp', '/media/album/siaga-1.webp', '/media/album/siaga-2.webp'],
+      album: 'seed-album-kampus', project: 'siaga-bencana', photos: ['/media/album/siaga-coding.webp', '/media/album/siaga-3.webp', '/media/album/siaga-4.webp', '/media/album/siaga-1.webp', '/media/album/siaga-2.webp'],
+    },
+    {
+      tag: 'Proyek kuliah', when: 'Semester 4', title: 'Proyek Data Mining EcoPack AI', short: 'Data Mining',
+      role: 'Penambangan Data · Kelompok 3 · bersama Wahyu Parningotan',
+      d: 'Melatih model CNN di lab kampus untuk memilah kemasan minuman dari foto, lalu menyiapkan dashboard untuk mencobanya. Dosen & PLP: Warnia Nengsih, S.Kom., M.Kom. · PLP: Tarisah Rahayu, S.Tr.Kom.',
+      people: ['Lukmanul Hakim', 'Wahyu Parningotan'],
+      project: 'ecopack-ai', album: 'seed-album-kampus', photos: ['/media/album/datmin-2.webp', '/media/album/datmin-1.webp'],
     },
     {
       tag: 'Sertifikat', when: '11 Jul 2026', title: 'Power BI for Beginners', short: 'Power BI',

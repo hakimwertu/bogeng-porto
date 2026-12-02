@@ -14,14 +14,15 @@ const chips = [
   { t: 'UI/UX', x: '-18%', y: '8%' },
   { t: 'Ikon 3D', x: '60%', y: '-7%' },
   { t: 'React', x: '70%', y: '66%' },
-  { t: 'Motion', x: '-14%', y: '74%' },
+  { t: 'Motion', x: '-14%', y: '56%' },
 ];
 
 export default function Hero() {
   const { started } = useApp();
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
-  const y = useTransform(scrollYProgress, [0, 1], ['0%', '22%']);
+  // bergerak naik (menjauh dari baris fakta di bawahnya), bukan turun menimpanya
+  const y = useTransform(scrollYProgress, [0, 1], ['0%', '-14%']);
   const fade = useTransform(scrollYProgress, [0, 0.85], [1, 0]);
   const mx = useSpring(useMotionValue(0), { stiffness: 80, damping: 18 });
   const my = useSpring(useMotionValue(0), { stiffness: 80, damping: 18 });

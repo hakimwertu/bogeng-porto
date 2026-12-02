@@ -479,7 +479,7 @@
     {
       "id": "seed-album-kampus",
       "title": "Proyek Kampus",
-      "description": "Momen di balik proyek kuliah: presentasi EyeOn (semester 3) dan Siaga Bencana bareng Agnes Jesisca (semester 4).",
+      "description": "Momen di balik proyek kuliah: presentasi EyeOn, UMKM Hub Bina Desa, Data Mining EcoPack AI, sampai ngoding Siaga Bencana bareng Agnes Jesisca.",
       "date": "",
       "cover_url": "/media/album/siaga-3.webp",
       "sort": 3
@@ -487,7 +487,7 @@
     {
       "id": "seed-album-kegiatan",
       "title": "Kegiatan",
-      "description": "Di luar kelas: PKM di Panti Asuhan Rumah Bahagia Pelita Kasih dan turnamen e-sport HIMASISTIFO bareng 2 SI E.",
+      "description": "Di luar kelas: WSBP bersama Kelompok 5, PKM di Panti Asuhan Rumah Bahagia Pelita Kasih, dan turnamen e-sport HIMASISTIFO bersama 2 SI E.",
       "date": "",
       "cover_url": "/media/album/pkm-3.webp",
       "sort": 4
@@ -733,6 +733,46 @@
       "caption": "Kunjungan belajar ke Rotte Bakery, foto bersama rombongan.",
       "date": "",
       "sort": 9
+    },
+    {
+      "id": "p-umkm-1",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/umkm-dokumentasi.webp",
+      "caption": "UMKM Hub Bina Desa selesai: sisi guest dan panel admin siap didemokan (semester 3).",
+      "date": "",
+      "sort": 0.5
+    },
+    {
+      "id": "p-sb-0",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/siaga-coding.webp",
+      "caption": "Ngoding Siaga Bencana di Android Studio, aplikasinya dicoba langsung di emulator.",
+      "date": "2026-07-21",
+      "sort": 0.8
+    },
+    {
+      "id": "p-wsbp-1",
+      "album_id": "seed-album-kegiatan",
+      "url": "/media/album/wsbp-mindmap.webp",
+      "caption": "WSBP · Kelompok 5 dengan mind map bisnis dari nol.",
+      "date": "",
+      "sort": 0
+    },
+    {
+      "id": "p-dm-1",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/datmin-2.webp",
+      "caption": "Data Mining · Mengerjakan EcoPack AI di lab komputer kampus.",
+      "date": "2026-07-01",
+      "sort": 0.6
+    },
+    {
+      "id": "p-dm-2",
+      "album_id": "seed-album-kampus",
+      "url": "/media/album/datmin-1.webp",
+      "caption": "Data Mining · Melatih dan menguji model CNN bersama tim.",
+      "date": "2026-07-01",
+      "sort": 0.7
     }
   ]
 }
