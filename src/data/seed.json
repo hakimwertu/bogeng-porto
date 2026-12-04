@@ -457,6 +457,36 @@
       "when": "Semester 2",
       "role": "Dashboard owner: rekap harian, akumulasi bulanan, dan logout",
       "tools": "CodeIgniter 4 · MySQL"
+    },
+    {
+      "id": "seed-desain-grafis",
+      "slug": "desain-grafis",
+      "title": "Desain Grafis MyAspri & AspriPay",
+      "description": "Materi cetak dan promosi untuk ekosistem MyAspri: paper bag MyAspri × AspriPay yang sudah dicetak, seragam mitra untuk 14 layanan, flyer pelatihan, sertifikat mitra, dan flyer promo voucher.",
+      "date": "2026-11-20",
+      "tags": [
+        "Proyek nyata",
+        "Desain grafis",
+        "Kemasan",
+        "Print"
+      ],
+      "kind": "static",
+      "url": "/cases/desain-grafis/index.html",
+      "thumb_url": "/media/thumbs/desain-grafis.webp",
+      "featured": true,
+      "sort": 5.5,
+      "team": "Magang di PT Teknologi Asianta Group",
+      "mentor": "Pembimbing: Reynaldi Aznan (Kepala IT) · Manager: Budi Nuari Perdana, S.E.",
+      "flow": [
+        "Brief dari tim",
+        "Konsep warna & identitas",
+        "Desain per layanan / bidang",
+        "Mockup & file siap cetak",
+        "Paper bag dicetak"
+      ],
+      "group": "magang",
+      "when": "Magang 2026",
+      "role": "Desainer grafis: paper bag, seragam mitra, flyer, dan sertifikat (51 desain)"
     }
   ],
   "albums": [
@@ -499,6 +529,14 @@
       "date": "",
       "cover_url": "/media/album/sertifikat-powerbi.webp",
       "sort": 5
+    },
+    {
+      "id": "seed-album-desain",
+      "title": "Desain Grafis",
+      "description": "Desain cetak dan promosi MyAspri & AspriPay selama magang: paper bag yang sudah dicetak, seragam mitra 14 layanan, flyer pelatihan, sertifikat, dan flyer promo.",
+      "date": "2026",
+      "cover_url": "/cases/desain-grafis/img/bag-paper-bag-mockup-myaspri-x-aspripay.webp",
+      "sort": 2.5
     }
   ],
   "photos": [
@@ -773,6 +811,414 @@
       "caption": "Data Mining · Melatih dan menguji model CNN bersama tim.",
       "date": "2026-07-01",
       "sort": 0.7
+    },
+    {
+      "id": "p-dg-01",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/bag-paper-bag-sablon-dieline-26-x-33-x-12-cm.webp",
+      "caption": "Paper Bag sablon · Dieline 26 × 33 × 12 cm",
+      "date": "",
+      "sort": 1
+    },
+    {
+      "id": "p-dg-02",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/bag-paper-bag-sablon-mockup-jadi-dilipat.webp",
+      "caption": "Paper Bag sablon · Mockup jadi (dilipat)",
+      "date": "",
+      "sort": 2
+    },
+    {
+      "id": "p-dg-03",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/bag-paper-bag-sablon-mockup.webp",
+      "caption": "Paper Bag sablon · Mockup",
+      "date": "",
+      "sort": 3
+    },
+    {
+      "id": "p-dg-04",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/bag-paper-bag-dieline-26-x-33-x-12-cm.webp",
+      "caption": "Paper Bag · Dieline 26 × 33 × 12 cm",
+      "date": "",
+      "sort": 4
+    },
+    {
+      "id": "p-dg-05",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/bag-paper-bag-mockup-myaspri-x-aspripay.webp",
+      "caption": "Paper Bag · Mockup MyAspri × AspriPay (versi yang dicetak)",
+      "date": "",
+      "sort": 5
+    },
+    {
+      "id": "p-dg-06",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/bag-paper-bag-mockup-jadi-dilipat.webp",
+      "caption": "Paper Bag · Mockup jadi (dilipat)",
+      "date": "",
+      "sort": 6
+    },
+    {
+      "id": "p-dg-07",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-01-cuci-setrika.webp",
+      "caption": "Seragam Mitra MyAspri · Cuci Setrika",
+      "date": "",
+      "sort": 7
+    },
+    {
+      "id": "p-dg-08",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-02-bersih-rumah.webp",
+      "caption": "Seragam Mitra MyAspri · Bersih Rumah",
+      "date": "",
+      "sort": 8
+    },
+    {
+      "id": "p-dg-09",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-03-potong-rumput.webp",
+      "caption": "Seragam Mitra MyAspri · Potong Rumput",
+      "date": "",
+      "sort": 9
+    },
+    {
+      "id": "p-dg-10",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-04-service-ac.webp",
+      "caption": "Seragam Mitra MyAspri · Service AC",
+      "date": "",
+      "sort": 10
+    },
+    {
+      "id": "p-dg-11",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-05-salon-mobil.webp",
+      "caption": "Seragam Mitra MyAspri · Salon Mobil",
+      "date": "",
+      "sort": 11
+    },
+    {
+      "id": "p-dg-12",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-06-pendamping-medis.webp",
+      "caption": "Seragam Mitra MyAspri · Pendamping Medis",
+      "date": "",
+      "sort": 12
+    },
+    {
+      "id": "p-dg-13",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-07-layanan-hukum.webp",
+      "caption": "Seragam Mitra MyAspri · Layanan Hukum",
+      "date": "",
+      "sort": 13
+    },
+    {
+      "id": "p-dg-14",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-08-bersih-selokan.webp",
+      "caption": "Seragam Mitra MyAspri · Bersih Selokan",
+      "date": "",
+      "sort": 14
+    },
+    {
+      "id": "p-dg-15",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-09-instalasi-listrik.webp",
+      "caption": "Seragam Mitra MyAspri · Instalasi Listrik",
+      "date": "",
+      "sort": 15
+    },
+    {
+      "id": "p-dg-16",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-10-les-private.webp",
+      "caption": "Seragam Mitra MyAspri · Les Private",
+      "date": "",
+      "sort": 16
+    },
+    {
+      "id": "p-dg-17",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-11-supir-pribadi.webp",
+      "caption": "Seragam Mitra MyAspri · Supir Pribadi",
+      "date": "",
+      "sort": 17
+    },
+    {
+      "id": "p-dg-18",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-12-foto-video.webp",
+      "caption": "Seragam Mitra MyAspri · Foto & Video",
+      "date": "",
+      "sort": 18
+    },
+    {
+      "id": "p-dg-19",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-13-desain-arsitektur.webp",
+      "caption": "Seragam Mitra MyAspri · Desain Arsitektur",
+      "date": "",
+      "sort": 19
+    },
+    {
+      "id": "p-dg-20",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-14-keamanan.webp",
+      "caption": "Seragam Mitra MyAspri · Keamanan",
+      "date": "",
+      "sort": 20
+    },
+    {
+      "id": "p-dg-21",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/seragam-sampul-14-layanan.webp",
+      "caption": "Seragam Mitra MyAspri · 14 layanan",
+      "date": "",
+      "sort": 21
+    },
+    {
+      "id": "p-dg-22",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/pelatihan-a-bidang-1-rumah-tangga-kebersihan.webp",
+      "caption": "Flyer pelatihan OMA · Bidang 1 · Rumah Tangga & Kebersihan",
+      "date": "",
+      "sort": 22
+    },
+    {
+      "id": "p-dg-23",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/pelatihan-a-bidang-2-teknik-ac-kelistrikan.webp",
+      "caption": "Flyer pelatihan OMA · Bidang 2 · Teknik AC & Kelistrikan",
+      "date": "",
+      "sort": 23
+    },
+    {
+      "id": "p-dg-24",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/pelatihan-a-bidang-3-transportasi-keamanan-otomotif.webp",
+      "caption": "Flyer pelatihan OMA · Bidang 3 · Transportasi, Keamanan & Otomotif",
+      "date": "",
+      "sort": 24
+    },
+    {
+      "id": "p-dg-25",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/pelatihan-a-bidang-4-layanan-hukum.webp",
+      "caption": "Flyer pelatihan OMA · Bidang 4 · Layanan Hukum",
+      "date": "",
+      "sort": 25
+    },
+    {
+      "id": "p-dg-26",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/pelatihan-a-bidang-5-pendampingan-medis.webp",
+      "caption": "Flyer pelatihan OMA · Bidang 5 · Pendampingan Medis",
+      "date": "",
+      "sort": 26
+    },
+    {
+      "id": "p-dg-27",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/pelatihan-a-bidang-6-pendidikan.webp",
+      "caption": "Flyer pelatihan OMA · Bidang 6 · Pendidikan",
+      "date": "",
+      "sort": 27
+    },
+    {
+      "id": "p-dg-28",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/pelatihan-a-bidang-7-arsitektur-sipil.webp",
+      "caption": "Flyer pelatihan OMA · Bidang 7 · Arsitektur & Sipil",
+      "date": "",
+      "sort": 28
+    },
+    {
+      "id": "p-dg-29",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/pelatihan-a-bidang-8-fotografi-videografi.webp",
+      "caption": "Flyer pelatihan OMA · Bidang 8 · Fotografi & Videografi",
+      "date": "",
+      "sort": 29
+    },
+    {
+      "id": "p-dg-30",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/sertifikat-b-geometris-bidang-1-rumah-tangga-kebersihan.webp",
+      "caption": "Sertifikat Mitra Terverifikasi OMA · Geometris · Bidang 1 · Rumah Tangga & Kebersihan",
+      "date": "",
+      "sort": 30
+    },
+    {
+      "id": "p-dg-31",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/sertifikat-b-geometris-bidang-2-teknik-ac-kelistrikan.webp",
+      "caption": "Sertifikat Mitra Terverifikasi OMA · Geometris · Bidang 2 · Teknik AC & Kelistrikan",
+      "date": "",
+      "sort": 31
+    },
+    {
+      "id": "p-dg-32",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/sertifikat-b-geometris-bidang-3-transportasi-keamanan-otomotif.webp",
+      "caption": "Sertifikat Mitra Terverifikasi OMA · Geometris · Bidang 3 · Transportasi, Keamanan & Otomotif",
+      "date": "",
+      "sort": 32
+    },
+    {
+      "id": "p-dg-33",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/sertifikat-b-geometris-bidang-4-layanan-hukum.webp",
+      "caption": "Sertifikat Mitra Terverifikasi OMA · Geometris · Bidang 4 · Layanan Hukum",
+      "date": "",
+      "sort": 33
+    },
+    {
+      "id": "p-dg-34",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/sertifikat-b-geometris-bidang-5-pendampingan-medis.webp",
+      "caption": "Sertifikat Mitra Terverifikasi OMA · Geometris · Bidang 5 · Pendampingan Medis",
+      "date": "",
+      "sort": 34
+    },
+    {
+      "id": "p-dg-35",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/sertifikat-b-geometris-bidang-6-pendidikan.webp",
+      "caption": "Sertifikat Mitra Terverifikasi OMA · Geometris · Bidang 6 · Pendidikan",
+      "date": "",
+      "sort": 35
+    },
+    {
+      "id": "p-dg-36",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/sertifikat-b-geometris-bidang-7-arsitektur-sipil.webp",
+      "caption": "Sertifikat Mitra Terverifikasi OMA · Geometris · Bidang 7 · Arsitektur & Sipil",
+      "date": "",
+      "sort": 36
+    },
+    {
+      "id": "p-dg-37",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/sertifikat-b-geometris-bidang-8-fotografi-videografi.webp",
+      "caption": "Sertifikat Mitra Terverifikasi OMA · Geometris · Bidang 8 · Fotografi & Videografi",
+      "date": "",
+      "sort": 37
+    },
+    {
+      "id": "p-dg-38",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-01-cuci-setrika.webp",
+      "caption": "Flyer promo MyAspri · Cuci Setrika",
+      "date": "",
+      "sort": 38
+    },
+    {
+      "id": "p-dg-39",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-02-bersih-rumah.webp",
+      "caption": "Flyer promo MyAspri · Bersih Rumah",
+      "date": "",
+      "sort": 39
+    },
+    {
+      "id": "p-dg-40",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-03-potong-rumput.webp",
+      "caption": "Flyer promo MyAspri · Potong Rumput",
+      "date": "",
+      "sort": 40
+    },
+    {
+      "id": "p-dg-41",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-04-service-ac.webp",
+      "caption": "Flyer promo MyAspri · Service AC",
+      "date": "",
+      "sort": 41
+    },
+    {
+      "id": "p-dg-42",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-05-salon-mobil.webp",
+      "caption": "Flyer promo MyAspri · Salon Mobil",
+      "date": "",
+      "sort": 42
+    },
+    {
+      "id": "p-dg-43",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-06-pendampingan-medis.webp",
+      "caption": "Flyer promo MyAspri · Pendampingan Medis",
+      "date": "",
+      "sort": 43
+    },
+    {
+      "id": "p-dg-44",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-07-layanan-hukum.webp",
+      "caption": "Flyer promo MyAspri · Layanan Hukum",
+      "date": "",
+      "sort": 44
+    },
+    {
+      "id": "p-dg-45",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-08-bersih-selokan.webp",
+      "caption": "Flyer promo MyAspri · Bersih Selokan",
+      "date": "",
+      "sort": 45
+    },
+    {
+      "id": "p-dg-46",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-09-instalasi-listrik.webp",
+      "caption": "Flyer promo MyAspri · Instalasi Listrik",
+      "date": "",
+      "sort": 46
+    },
+    {
+      "id": "p-dg-47",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-10-les-private.webp",
+      "caption": "Flyer promo MyAspri · Les Private",
+      "date": "",
+      "sort": 47
+    },
+    {
+      "id": "p-dg-48",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-11-supir-pribadi.webp",
+      "caption": "Flyer promo MyAspri · Supir Pribadi",
+      "date": "",
+      "sort": 48
+    },
+    {
+      "id": "p-dg-49",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-12-foto-video.webp",
+      "caption": "Flyer promo MyAspri · Foto & Video",
+      "date": "",
+      "sort": 49
+    },
+    {
+      "id": "p-dg-50",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-13-desain-arsitektur.webp",
+      "caption": "Flyer promo MyAspri · Desain Arsitektur",
+      "date": "",
+      "sort": 50
+    },
+    {
+      "id": "p-dg-51",
+      "album_id": "seed-album-desain",
+      "url": "/cases/desain-grafis/img/promo-flyer-14-keamanan.webp",
+      "caption": "Flyer promo MyAspri · Keamanan",
+      "date": "",
+      "sort": 51
     }
   ]
 }

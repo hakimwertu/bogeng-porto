@@ -14,7 +14,7 @@ export const site = {
   intro: 'halo, saya Bogeng.',
   headline: 'Membuat informasi enak dilihat, bukan cuma dibaca.',
   bio:
-    'Orang sekarang tidak cuma butuh informasi, tapi juga cara menyajikannya yang enak dilihat. Teks panjang sering membuat orang keburu malas membaca. Karena itu saya suka berburu konsep video sinematik, desain tipografi, serta web dan aplikasi yang animasinya hidup, lalu menerapkannya sendiri supaya hasilnya tidak terasa boring :)',
+    'Informasi lebih mudah sampai kalau tampilannya menarik. Karena itu saya meramu gaya sinematik, tipografi, dan animasi yang hidup ke dalam web dan aplikasi, supaya tidak boring :)',
   availability: 'Terbuka untuk proyek & kolaborasi',
   timezone: 'Asia/Jakarta',
   cv: '', // ✎ taruh file CV di public/cv.pdf lalu isi '/cv.pdf' → tombol "Unduh CV" muncul otomatis
@@ -35,10 +35,10 @@ export const site = {
   // angka ringkas (diambil dari isi case study)
   // angka ringkas, dihitung dari SEMUA proyek (bukan satu proyek saja)
   stats: [
-    { value: 15, suffix: '', label: 'proyek, dari tugas semester 2 sampai proyek nyata waktu magang' },
+    { value: 16, suffix: '', label: 'proyek, dari tugas semester 2 sampai proyek nyata waktu magang' },
     { value: 1805, suffix: '', label: 'layar aplikasi yang saya rancang (AspriPay, MyAspri, ILG Driver, Toko Alkes)' },
     { value: 383, suffix: '', label: 'ikon 3D yang saya buat satu per satu' },
-    { value: 5, suffix: '', label: 'proyek nyata dari magang, untuk masyarakat dan staf perusahaan' },
+    { value: 6, suffix: '', label: 'proyek nyata dari magang, untuk masyarakat dan staf perusahaan' },
   ],
 
   // "Apa yang bisa saya bantu?" → tiap layanan digantung di rak seperti pakaian (klik untuk detail)
@@ -80,7 +80,7 @@ export const site = {
     card: '/media/idcard-asianta.webp',
     strap: 'PT TEKNOLOGI ASIANTA GROUP',
     text: 'Magang saya 4 bulan, 24 Agustus sampai 24 Desember 2026: dua bulan di PT Indonesia Lestari Group, lalu dipindah ke PT Teknologi Asianta Group dengan manager yang sama. Untuk pertama kalinya yang saya kerjakan bukan tugas kuliah. Peran utama saya UI/UX designer: merancang alur dan desain aplikasi yang dipakai masyarakat untuk bayar dan pesan jasa, serta dipakai staf perusahaan untuk kerja tiap hari. Untuk web AspriPay, saya juga membangun frontend-nya. Dibimbing Reynaldi Aznan (Kepala IT) dan diarahkan manager Budi Nuari Perdana, S.E.',
-    points: ['AspriPay: redesain aplikasi, 128 ikon 3D, dan frontend web', 'MyAspri Mitra & Customer: lebih dari 1.000 layar', 'ILG Driver & Toko Alkes: aplikasi driver, toko online, dan back-office staf'],
+    points: ['AspriPay: redesain aplikasi, 128 ikon 3D, dan frontend web', 'MyAspri Mitra & Customer: lebih dari 1.000 layar', 'ILG Driver & Toko Alkes: aplikasi driver, toko online, dan back-office staf', 'Desain grafis: paper bag (sudah dicetak), seragam mitra, flyer, dan sertifikat'],
   },
 
   // "Toolkit" (tidak ditampilkan lagi di beranda, dipakai di tempat lain bila perlu)

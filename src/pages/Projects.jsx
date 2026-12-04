@@ -16,7 +16,7 @@ import { sfx } from '../lib/sound';
  * baru tombol di pratinjau yang masuk ke studi kasus lengkap.
  */
 const GROUPS = [
-  { key: 'magang', no: '01', eyebrow: 'Proyek nyata', title: 'Magang 2026', lead: 'Aplikasi sungguhan untuk masyarakat dan staf perusahaan. Peran utama saya UI/UX designer: alur, layar, dan ikon 3D. Untuk web AspriPay, saya juga membangun frontend-nya.' },
+  { key: 'magang', no: '01', eyebrow: 'Proyek nyata', title: 'Magang 2026', lead: 'Aplikasi sungguhan untuk masyarakat dan staf perusahaan. Peran utama saya UI/UX designer: alur, layar, dan ikon 3D, ditambah desain grafis untuk materi cetak. Untuk web AspriPay, saya juga membangun frontend-nya.' },
   { key: 'unggulan', no: '02', eyebrow: 'Proyek kuliah', title: 'Pilihan', lead: 'Tiga proyek kuliah yang paling mewakili cara saya bekerja: Android, frontend, dan UI/UX.' },
   { key: 'lainnya', no: '03', eyebrow: 'Proyek kuliah', title: 'Lainnya', lead: 'Web, data, manajemen proyek, dan bisnis. Klik untuk melihat ringkasannya.' },
 ];
