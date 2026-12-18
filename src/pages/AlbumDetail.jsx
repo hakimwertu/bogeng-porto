@@ -9,7 +9,6 @@ import BounceText from '../components/BounceText';
 import Lightbox from '../components/Lightbox';
 import { useCollection } from '../lib/store';
 import { fmtDate } from '../lib/hooks';
-import { focusStyle } from '../lib/focus';
 import { sfx } from '../lib/sound';
 
 export default function AlbumDetail() {
@@ -62,7 +61,7 @@ export default function AlbumDetail() {
             transition={{ duration: 0.7, delay: (i % 4) * 0.05 }}
           >
             <button onClick={() => { setOpen(i); sfx.click(); }} data-cursor="Perbesar" aria-label={`Buka foto ${p.caption || i + 1}`}>
-              <Img src={p.url} alt={p.caption || ''} loading="eager" style={focusStyle(p.url)} />
+              <Img src={p.url} alt={p.caption || ''} loading="eager" />
             </button>
             {(p.caption || p.date) && (
               <figcaption>

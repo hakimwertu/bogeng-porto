@@ -487,6 +487,37 @@
       "group": "magang",
       "when": "Magang 2026",
       "role": "Desainer grafis: paper bag, seragam mitra, flyer, dan sertifikat (51 desain)"
+    },
+    {
+      "id": "seed-sistem-sekolah",
+      "slug": "sistem-sekolah",
+      "title": "Sistem Sekolah MyAspri",
+      "description": "Ekosistem digital SMK MyAspri dari PRD sampai prototipe: web sekolah, aplikasi wali murid, aplikasi guru, panel administrasi, panel kesiswaan, dan dashboard kepala sekolah yang membaca satu data yang sama.",
+      "date": "2026-12-17",
+      "tags": [
+        "Proyek nyata",
+        "UI/UX",
+        "Ikon 3D",
+        "Web & Mobile"
+      ],
+      "kind": "static",
+      "url": "/cases/sistem-sekolah/index.html",
+      "thumb_url": "/media/thumbs/sistem-sekolah.webp",
+      "featured": true,
+      "sort": 1.5,
+      "team": "Magang di PT Indonesia Lestari Group",
+      "mentor": "Pembimbing: Reynaldi Aznan (Kepala IT) · Manager: Budi Nuari Perdana, S.E.",
+      "flow": [
+        "Siswa check-in di gerbang",
+        "Kabar masuk ke HP wali",
+        "Guru catat nilai & adab",
+        "Admin terbitkan tagihan",
+        "Kepala sekolah pantau dashboard"
+      ],
+      "group": "magang",
+      "when": "Magang 2026",
+      "role": "UI/UX designer: 6 produk, 270 layar, 63 ikon & objek 3D, dan prototipe HTML",
+      "tools": "Figma · AI untuk ikon 3D & prototipe"
     }
   ],
   "albums": [
@@ -571,14 +602,6 @@
       "caption": "Selesai juga!",
       "date": "2026-07-21",
       "sort": 3
-    },
-    {
-      "id": "p-sb-4",
-      "album_id": "seed-album-kampus",
-      "url": "/media/album/siaga-4.webp",
-      "caption": "Lukmanul Hakim & Agnes Jesisca di kampus.",
-      "date": "2026-07-21",
-      "sort": 4
     },
     {
       "id": "p-eo-1",

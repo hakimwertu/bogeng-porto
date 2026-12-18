@@ -77,7 +77,7 @@ export default function Kegiatan() {
             {a.photos?.length > 0 && (
               <div className="kg-media">
                 {a.photos.slice(0, 2).map((src) => (
-                  <Link key={src} to={a.album ? `/album/${a.album}` : '#'} data-cursor="Lihat">
+                  <Link key={src} to={a.album ? `/album/${a.album}` : '#'} data-cursor="Lihat" style={{ '--bg': `url(${src})` }}>
                     <Img src={src} alt={a.title} style={focusStyle(src)} />
                   </Link>
                 ))}

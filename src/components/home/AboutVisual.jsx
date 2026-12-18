@@ -14,6 +14,7 @@ const ITEMS = [
   ['bogeng-coffee', 'Bogeng Coffee Shop', 'Kasir & menu online, live di Vercel'],
   ['siaga-bencana', 'Siaga Bencana', 'Aplikasi Android tanggap bencana'],
   ['toko-alkes', 'Toko Alkes', 'Belanja alat kesehatan, redesign'],
+  ['sistem-sekolah', 'Sistem Sekolah MyAspri', 'Web, app wali, app guru, dan panel sekolah'],
   ['freshwrap', 'FreshWrap', 'Bisnis kemasan makanan segar'],
   ['coffee-insights', 'Coffee Insights', 'Dashboard Power BI'],
   ['myaspri-mitra', 'MyAspri Mitra', 'Aplikasi mitra asisten rumah tangga'],

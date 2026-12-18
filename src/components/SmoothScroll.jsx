@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import Lenis from 'lenis';
 import { useLocation } from 'react-router-dom';
 import { useReducedMotion } from '../lib/hooks';
+import { scrollWhenReady } from '../lib/scrollTo';
 
 /** Smooth scroll (Lenis) + scroll ke anchor / atas saat ganti halaman. */
 export default function SmoothScroll() {
@@ -30,15 +31,12 @@ export default function SmoothScroll() {
     window.__lenis?.start();
     document.body.style.overflow = '';
     document.documentElement.style.overflow = '';
-    const go = () => {
-      if (hash) {
-        const el = document.querySelector(hash);
-        if (el) return window.__lenis ? window.__lenis.scrollTo(el, { offset: -40 }) : el.scrollIntoView();
-      }
-      window.__lenis ? window.__lenis.scrollTo(0, { immediate: true }) : scrollTo(0, 0);
-    };
-    const t = setTimeout(go, hash ? 450 : 0);
-    return () => clearTimeout(t);
+    if (hash) {
+      // tunggu halaman tujuan selesai dirender, lalu lompat-dekat + meluncur halus
+      const t = setTimeout(() => scrollWhenReady(hash), 80);
+      return () => clearTimeout(t);
+    }
+    window.__lenis ? window.__lenis.scrollTo(0, { immediate: true, force: true }) : scrollTo(0, 0);
   }, [pathname, hash]);
 
   return null;

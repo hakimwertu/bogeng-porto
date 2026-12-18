@@ -4188,3 +4188,13 @@ body { overflow-x: clip; }
   .ss-sentence { justify-content: flex-start; font-size: 19px; gap: 0.3em; }
   .ss-chip-wrap { min-width: 0; }
 }
+
+/* Foto album & kegiatan tampil utuh: tidak ada kepala atau badan yang terpotong */
+.masonry { display: block; columns: 3 300px; column-gap: clamp(12px, 1.6vw, 24px); }
+.m-item { break-inside: avoid; margin: 0 0 clamp(16px, 2vw, 28px); display: block; }
+.m-item button { aspect-ratio: auto; height: auto; display: block; width: 100%; }
+.m-item .img { width: 100%; height: auto; object-fit: contain; display: block; }
+.m-item .img:not(.is-loaded) { min-height: 220px; }
+.kg-media a { position: relative; display: block; overflow: hidden; border-radius: 14px; aspect-ratio: 4 / 3; background: rgba(0,0,0,.18); }
+.kg-media a::before { content: ""; position: absolute; inset: -20px; background: var(--bg) center / cover; filter: blur(18px) brightness(.85); opacity: .9; }
+.kg-media a img, .kg-media a .img { position: relative; width: 100%; height: 100%; aspect-ratio: auto; object-fit: contain !important; object-position: center !important; border-radius: 0; }

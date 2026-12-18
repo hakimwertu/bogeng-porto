@@ -35,10 +35,10 @@ export const site = {
   // angka ringkas (diambil dari isi case study)
   // angka ringkas, dihitung dari SEMUA proyek (bukan satu proyek saja)
   stats: [
-    { value: 16, suffix: '', label: 'proyek, dari tugas semester 2 sampai proyek nyata waktu magang' },
-    { value: 1805, suffix: '', label: 'layar aplikasi yang saya rancang (AspriPay, MyAspri, ILG Driver, Toko Alkes)' },
-    { value: 383, suffix: '', label: 'ikon 3D yang saya buat satu per satu' },
-    { value: 6, suffix: '', label: 'proyek nyata dari magang, untuk masyarakat dan staf perusahaan' },
+    { value: 17, suffix: '', label: 'proyek, dari tugas semester 2 sampai proyek nyata waktu magang' },
+    { value: 2075, suffix: '', label: 'layar aplikasi yang saya rancang (AspriPay, MyAspri, ILG Driver, Toko Alkes, Sekolah MyAspri)' },
+    { value: 446, suffix: '', label: 'ikon 3D yang saya buat satu per satu' },
+    { value: 7, suffix: '', label: 'proyek nyata dari magang, untuk masyarakat dan staf perusahaan' },
   ],
 
   // "Apa yang bisa saya bantu?" → tiap layanan digantung di rak seperti pakaian (klik untuk detail)
@@ -71,6 +71,7 @@ export const site = {
     { when: 'Magang', title: 'MyAspri Mitra', role: 'UI/UX designer · proyek nyata', d: 'Aplikasi kerja untuk mitra MyAspri: terima pesanan, kerjakan, sampai penghasilan cair. Saya merancang 524 layar terang & gelap dan 94 ikon 3D.' },
     { when: 'Magang', title: 'ILG Driver', role: 'UI/UX designer · proyek nyata', d: 'Aplikasi kerja harian driver penjemput limbah B3. Tampilannya saya rombak total dengan alur yang tetap, supaya driver tidak perlu belajar ulang.' },
     { when: 'Magang', title: 'Toko Alkes', role: 'UI/UX designer · proyek nyata', d: 'Toko alat kesehatan dengan tiga pintu: aplikasi, web e-commerce, dan back-office staf. Saya merancang alur baru dan desain semuanya, 567 layar dan kondisi, plus 118 ikon 3D.' },
+    { when: 'Magang', title: 'Sistem Sekolah MyAspri', role: 'UI/UX designer · proyek nyata', d: 'Sistem sekolah digital SMK MyAspri dari PRD sampai prototipe: web sekolah, App Wali Murid, App Guru, Panel Administrasi, Panel Kesiswaan, dan Dashboard Kepala Sekolah. Saya merancang 270 layar, 63 ikon & objek 3D, dan prototipe HTML-nya.' },
   ],
 
   // ID card magang (section lanyard di beranda)
@@ -79,8 +80,8 @@ export const site = {
     role: 'UI/UX Designer',
     card: '/media/idcard-asianta.webp',
     strap: 'PT TEKNOLOGI ASIANTA GROUP',
-    text: 'Magang saya 4 bulan, 24 Agustus sampai 24 Desember 2026: dua bulan di PT Indonesia Lestari Group, lalu dipindah ke PT Teknologi Asianta Group dengan manager yang sama. Untuk pertama kalinya yang saya kerjakan bukan tugas kuliah. Peran utama saya UI/UX designer: merancang alur dan desain aplikasi yang dipakai masyarakat untuk bayar dan pesan jasa, serta dipakai staf perusahaan untuk kerja tiap hari. Untuk web AspriPay, saya juga membangun frontend-nya. Dibimbing Reynaldi Aznan (Kepala IT) dan diarahkan manager Budi Nuari Perdana, S.E.',
-    points: ['AspriPay: redesain aplikasi, 128 ikon 3D, dan frontend web', 'MyAspri Mitra & Customer: lebih dari 1.000 layar', 'ILG Driver & Toko Alkes: aplikasi driver, toko online, dan back-office staf', 'Desain grafis: paper bag (sudah dicetak), seragam mitra, flyer, dan sertifikat'],
+    text: 'Magang saya 4 bulan, 24 Agustus sampai 24 Desember 2026: dua bulan di PT Indonesia Lestari Group, lalu dipindah ke PT Teknologi Asianta Group dengan manager yang sama. Untuk pertama kalinya yang saya kerjakan bukan tugas kuliah. Peran utama saya UI/UX designer: merancang alur dan desain aplikasi yang dipakai masyarakat untuk bayar dan pesan jasa, serta dipakai staf perusahaan untuk kerja tiap hari, sampai sistem digital untuk sekolah. Untuk web AspriPay, saya juga membangun frontend-nya. Dibimbing Reynaldi Aznan (Kepala IT) dan diarahkan manager Budi Nuari Perdana, S.E.',
+    points: ['AspriPay: redesain aplikasi, 128 ikon 3D, dan frontend web', 'MyAspri Mitra & Customer: lebih dari 1.000 layar', 'ILG Driver & Toko Alkes: aplikasi driver, toko online, dan back-office staf', 'Sistem Sekolah MyAspri: 6 produk, 270 layar, dan prototipe HTML', 'Desain grafis: paper bag (sudah dicetak), seragam mitra, flyer, dan sertifikat'],
   },
 
   // "Toolkit" (tidak ditampilkan lagi di beranda, dipakai di tempat lain bila perlu)
@@ -168,7 +169,7 @@ export const site = {
       role: 'Semester 4 · bersama Agnes Jesisca',
       d: 'Dua bulan ngoding berdua di Android Studio sampai aplikasinya berjalan di ponsel. Dosen: Shumaya Resty Ramadhani, S.S.T., M.Sc. · AIL/PLP: Irgi Yoga Pangestu, S.Tr.Kom.',
       people: ['Lukmanul Hakim', 'Agnes Jesisca'],
-      album: 'seed-album-kampus', project: 'siaga-bencana', photos: ['/media/album/siaga-coding.webp', '/media/album/siaga-3.webp', '/media/album/siaga-4.webp', '/media/album/siaga-1.webp', '/media/album/siaga-2.webp'],
+      album: 'seed-album-kampus', project: 'siaga-bencana', photos: ['/media/album/siaga-coding.webp', '/media/album/siaga-3.webp', '/media/album/siaga-1.webp', '/media/album/siaga-2.webp'],
     },
     {
       tag: 'Proyek kuliah', when: 'Semester 4', title: 'Proyek Data Mining EcoPack AI', short: 'Data Mining',
@@ -193,7 +194,7 @@ export const site = {
     {
       tag: 'Magang', when: '20 Okt – 24 Des 2026', title: 'Lanjut di PT Teknologi Asianta Group', short: 'TAG',
       role: 'Dua bulan berikutnya · manager yang sama',
-      d: 'Mulai 20 Oktober 2026 dipindah ke PT Teknologi Asianta Group, sampai magang selesai 24 Desember 2026. Mendesain V2 AspriPay, MyAspri Mitra, ILG Driver, dan Toko Alkes, membuat app screenshots untuk toko aplikasi, landing page OMA, sampai poster dan sertifikat.',
+      d: 'Mulai 20 Oktober 2026 dipindah ke PT Teknologi Asianta Group, sampai magang selesai 24 Desember 2026. Mendesain V2 AspriPay, MyAspri Mitra, ILG Driver, Toko Alkes, dan Sistem Sekolah MyAspri, membuat app screenshots untuk toko aplikasi, landing page OMA, sampai poster dan sertifikat.',
       people: ['Reynaldi Aznan · pembimbing, Kepala IT', 'Budi Nuari Perdana, S.E. · manager'],
       project: 'myaspri-mitra', album: 'seed-album-magang', photos: ['/media/album/magang-potret.webp', '/media/album/magang-tag-kantor.webp', '/media/idcard-asianta.webp'],
     },

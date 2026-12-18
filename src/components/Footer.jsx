@@ -66,7 +66,7 @@ export default function Footer() {
           doodleCount={10}
           columns={[
             { title: 'Jelajahi', links: [{ label: 'Beranda', href: '/' }, { label: 'Proyek', href: '/proyek' }, { label: 'Kegiatan', href: '/kegiatan' }, { label: 'Album', href: '/album' }] },
-            { title: 'Proyek nyata', links: [{ label: 'AspriPay', href: '/proyek/aspripay' }, { label: 'MyAspri Mitra', href: '/proyek/myaspri-mitra' }, { label: 'Toko Alkes', href: '/proyek/toko-alkes' }, { label: 'ILG Driver', href: '/proyek/ilg-driver' }] },
+            { title: 'Proyek nyata', links: [{ label: 'AspriPay', href: '/proyek/aspripay' }, { label: 'MyAspri Mitra', href: '/proyek/myaspri-mitra' }, { label: 'Toko Alkes', href: '/proyek/toko-alkes' }, { label: 'ILG Driver', href: '/proyek/ilg-driver' }, { label: 'Sekolah MyAspri', href: '/proyek/sistem-sekolah' }] },
             { title: 'Kuliah', links: [{ label: 'Siaga Bencana', href: '/proyek/siaga-bencana' }, { label: 'Bogeng Coffee', href: '/proyek/bogeng-coffee-shop' }, { label: 'EyeOn', href: '/proyek/eyeon' }, { label: 'Semua proyek', href: '/proyek' }] },
             { title: 'Sapa saya', links: [{ label: 'Instagram', href: c.instagram }, { label: 'LinkedIn', href: c.linkedin }, { label: 'WhatsApp', href: `https://wa.me/${c.whatsapp}` }, { label: 'Email', href: `mailto:${c.email}` }] },
           ]}

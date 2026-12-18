@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { smoothScrollTo } from '../../lib/scrollTo';
 import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform, useMotionValue, useSpring } from 'framer-motion';
 import Typewriter from '../Typewriter';
@@ -9,13 +10,6 @@ import Img from '../Img';
 import { site } from '../../data/site';
 import { useApp } from '../../lib/hooks';
 import { sfx } from '../../lib/sound';
-
-const chips = [
-  { t: 'UI/UX', x: '-18%', y: '8%' },
-  { t: 'Ikon 3D', x: '60%', y: '-7%' },
-  { t: 'React', x: '70%', y: '66%' },
-  { t: 'Motion', x: '-14%', y: '56%' },
-];
 
 export default function Hero() {
   const { started } = useApp();
@@ -28,8 +22,6 @@ export default function Hero() {
   const my = useSpring(useMotionValue(0), { stiffness: 80, damping: 18 });
   const rotY = useTransform(mx, [-1, 1], [-14, 14]);
   const rotX = useTransform(my, [-1, 1], [10, -10]);
-  const chipX = useTransform(mx, [-1, 1], [-18, 18]);
-  const chipY = useTransform(my, [-1, 1], [-14, 14]);
   const [typed, setTyped] = useState(false);
 
   return (
@@ -69,7 +61,7 @@ export default function Hero() {
               </Link>
             </Magnetic>
             <Magnetic>
-              <Link to="/#kontak" className="btn btn-ghost" data-cursor="Sapa" onClick={() => sfx.click()}>
+              <Link to="/#kontak" className="btn btn-ghost" data-cursor="Sapa" onClick={(e) => { sfx.click(); if (smoothScrollTo('#kontak')) e.preventDefault(); }}>
                 Hubungi saya
               </Link>
             </Magnetic>
@@ -93,18 +85,6 @@ export default function Hero() {
             <Img src={site.photo} alt={`Foto ${site.name}`} />
             <p className="serif it">si {site.nickname}, {new Date().getFullYear()}</p>
           </div>
-          {chips.map((c, i) => (
-            <motion.span
-              key={c.t}
-              className="orbit-chip mono"
-              style={{ left: c.x, top: c.y, x: chipX, y: chipY }}
-              initial={{ scale: 0 }}
-              animate={started ? { scale: 1 } : {}}
-              transition={{ delay: 1 + i * 0.12, type: 'spring', stiffness: 300, damping: 14 }}
-            >
-              {c.t}
-            </motion.span>
-          ))}
         </motion.div>
       </motion.div>
 

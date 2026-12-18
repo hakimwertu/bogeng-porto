@@ -5,7 +5,6 @@
  * untuk foto baru: '/media/album/nama.webp': 'x% y%'.
  */
 export const FOCUS = {
-  "/media/album/siaga-4.webp": "50% 82%",
   "/media/album/wsbp-mindmap.webp": "50% 60%",
   "/media/album/umkm-dokumentasi.webp": "50% 82%",
   "/media/album/siaga-coding.webp": "50% 46%",

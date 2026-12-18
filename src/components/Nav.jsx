@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { smoothScrollTo } from '../lib/scrollTo';
 import { AnimatePresence, motion } from 'framer-motion';
 import { site } from '../data/site';
 import { useMedia, useSfx, useTheme } from '../lib/hooks';
@@ -35,14 +36,8 @@ const activeFor = (path) => {
   return i >= 0 ? i : 0;
 };
 
-/** Gulir ke #kontak di beranda (Lenis kalau ada). */
-const goContact = () => {
-  const el = document.getElementById('kontak');
-  if (!el) return false;
-  if (window.__lenis) window.__lenis.scrollTo(el, { offset: -40 });
-  else el.scrollIntoView({ behavior: 'smooth' });
-  return true;
-};
+/** Gulir ke #kontak di beranda: lompat dekat, lalu meluncur halus. */
+const goContact = () => smoothScrollTo('#kontak');
 
 export default function Nav() {
   const sfx = useSfx();
@@ -106,8 +101,7 @@ export default function Nav() {
               if (to === '/#kontak') {
                 setNavIdx(i);
                 if (loc.pathname === '/' && goContact()) return;
-                go('/');
-                setTimeout(() => goContact(), 650);
+                go('/#kontak'); // SmoothScroll yang menggulir setelah beranda siap
                 return;
               }
               setNavIdx(i);
