@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Logo kurir dan pembayaran</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="d6d40fa4-0fa0-4d0d-8510-b88666367f0d" data-page="Brand.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{sheet}}" hint-placeholder-val="{{false}}"><div style="grid-column: 1 / -1; font: 600 20px/28px Geist, system-ui, sans-serif; color: #0F172A; letter-spacing: -0.02em">Logo kurir dan pembayaran<div style="font-size: 13px; font-weight: 400; color: #64748B; margin-top: 2px">Dipakai di pengiriman, pembayaran, detail pesanan, dan footer. Selalu di atas kotak putih.</div></div></sc-if>
+<sc-for list="{{list}}" as="it" hint-placeholder-count="1">
+<span style="{{cellStyle}}">
+<span style="{{boxStyle}}">
+<sc-if value="{{it.f.indah}}" hint-placeholder-val="{{false}}"><img src="./assets/04a4877b842044b443690edaf07e1753.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.grab}}" hint-placeholder-val="{{false}}"><img src="./assets/24ca2d1cb9154dd06a76cd3d6202e3ab.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.gosend}}" hint-placeholder-val="{{false}}"><img src="./assets/bfa627b349b1cefebe7f5b38bb36a43d.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.anteraja}}" hint-placeholder-val="{{false}}"><img src="./assets/d0a8fb7e11a18eaebcd4c2ffe002de6b.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.sicepat}}" hint-placeholder-val="{{false}}"><img src="./assets/a92ea30abfb245efbda73f51608665ff.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.jntcargo}}" hint-placeholder-val="{{false}}"><img src="./assets/eb5a3e8e15fa3382e31992f47d690777.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.jnt}}" hint-placeholder-val="{{false}}"><img src="./assets/2730ef785b6820f18ba05a1ff7591e64.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.jne}}" hint-placeholder-val="{{false}}"><img src="./assets/23f2a1b6075152f56ca55602a40f4851.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.bsi}}" hint-placeholder-val="{{false}}"><img src="./assets/9102dd226831edd99be339b76225b535.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.bca}}" hint-placeholder-val="{{false}}"><img src="./assets/0f51e8b31ab7c61a4d0e6e98533143c3.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.mandiri}}" hint-placeholder-val="{{false}}"><img src="./assets/367a4c9535766094ed530231db6d7059.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.bni}}" hint-placeholder-val="{{false}}"><img src="./assets/386e2e5a341421b8a055f185bbbe1aec.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.bri}}" hint-placeholder-val="{{false}}"><img src="./assets/67e25c0973e6f890ed5d074889dee52c.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.byond}}" hint-placeholder-val="{{false}}"><img src="./assets/61e3414c1b7c0b090955e5cb158fc1cb.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.seabank}}" hint-placeholder-val="{{false}}"><img src="./assets/5be944af23cbb13f8536763a386a68fa.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.dana}}" hint-placeholder-val="{{false}}"><img src="./assets/197ffa692060b2d6e55d81176614ca74.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.gopay}}" hint-placeholder-val="{{false}}"><img src="./assets/d673869b682bab5bf92cecda76ed50e8.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.ovo}}" hint-placeholder-val="{{false}}"><img src="./assets/b2851d98503edc9907e41bdbe0280ee1.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.qris}}" hint-placeholder-val="{{false}}"><img src="./assets/682b534b94a62c9a7777ea2aff117244.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+<sc-if value="{{it.f.shopeepay}}" hint-placeholder-val="{{false}}"><img src="./assets/314fbbd0dec8b9318d8acc0b4e6a9783.webp" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></sc-if>
+</span>
+<sc-if value="{{sheet}}" hint-placeholder-val="{{false}}"><span style="font: 500 11px/1 Geist, system-ui, sans-serif; color: #64748B">{{it.name}}</span></sc-if>
+</span>
+</sc-for>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"k":{"editor":"text","default":""},"w":{"editor":"int","default":72,"min":20,"max":400},"h":{"editor":"int","default":28,"min":12,"max":200},"$preview":{"width":780,"height":560}}'>
+const NAMES = ["indah", "grab", "gosend", "anteraja", "sicepat", "jntcargo", "jnt", "jne", "bsi", "bca", "mandiri", "bni", "bri", "byond", "seabank", "dana", "gopay", "ovo", "qris", "shopeepay"];
+class Component extends DCLogic {
+  renderVals() {
+    const k = this.props.k; const sheet = !k; const w = Number(this.props.w) || 72; const h = Number(this.props.h) || 28;
+    const list = (sheet ? NAMES : [k]).map((n) => { const f = {}; f[n] = true; return { name:n, f }; });
+    return {
+      list, sheet,
+      rootStyle: sheet ? 'width: 780px; min-height: 560px; box-sizing: border-box; align-content: start; padding: 32px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 14px; background: #F8FAFC' : 'display: inline-flex; flex: none; line-height: 0',
+      cellStyle: sheet ? 'display: flex; flex-direction: column; align-items: center; gap: 8px' : 'display: inline-flex',
+      boxStyle: sheet ? 'width: 160px; height: 64px; box-sizing: border-box; padding: 12px 16px; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px #E2E8F0; display: inline-flex' : 'width: ' + w + 'px; height: ' + h + 'px; display: inline-flex; flex: none'
+    };
+  }
+}
+</script>
+</body>
+</html>

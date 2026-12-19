@@ -544,7 +544,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border
 .brands span{width:84px;height:48px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
 .brands img{max-width:62px;max-height:26px;object-fit:contain}
 .marq.wide img{width:330px;aspect-ratio:1440/900;border-radius:12px;border:1px solid var(--line);object-position:top left}
-</style>
+.pmodal .devc{width:min(1400px,96vw)!important;height:92vh!important;border-radius:18px!important;padding:0!important;transform:none!important;background:#F4F8F7!important;overflow:hidden}.pmodal iframe{border-radius:0!important}</style>
 </head>
 <body class="locked">
 <div class="bgp" aria-hidden="true"></div>
@@ -1220,7 +1220,7 @@ const pm = $('#pm'), pmf = $('#pmf'), dev = $('#pmDev');
 function fitDev() { if (!pm.classList.contains('on')) return; const wide = pm.classList.contains('wide'); const W = wide ? 1440 : 410, H = wide ? 900 : 864; const s = Math.min(1, (innerWidth - (wide ? 40 : 40)) / (W + 20), (innerHeight - 40) / (H + 20)); dev.style.transform = `scale(${s})`; dev.style.margin = `${-(1 - s) * (H + 20) / 2}px ${-(1 - s) * (W + 20) / 2}px`; }
 $$('[data-proto]').forEach((b) => b.onclick = () => {
   const kind = b.dataset.proto, wide = kind !== 'app'; pm.classList.toggle('wide', wide);
-  pmf.src = 'proto/' + kind + '.html';
+  pmf.src = 'prototipe/index.html#' + kind;
   $('#pmSide').innerHTML = wide ? '' : `<h4>Prototipe Toko Alkes</h4><p>Semua tombol punya tujuan. Data di dalamnya contoh fiktif.</p><ul><li>0812-0000-0101 · password alkes123</li><li>0812-0000-0202 · aktivasi partner klinik</li><li>Nomor lain · daftar akun baru</li><li>Kartu 4000 0000 0000 0002 · ditolak</li><li>Cek status QRIS/VA: 1× belum, 2× lunas</li><li>Verifikasi nakes disetujui otomatis ±7 detik</li></ul><p>Versi web memakai akun yang sama. Back-office: rafa@contoh.test · staf2026</p>`;
   pm.classList.add('on'); document.body.style.overflow = 'hidden'; fitDev(); sfx.bell(); });
 function closePm() { pm.classList.remove('on'); pmf.src = 'about:blank'; document.body.style.overflow = ''; }

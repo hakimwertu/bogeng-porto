@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prototipe Toko Alkes · Aplikasi, Web &amp; Back-office</title>
+<style>
+@font-face{font-family:Geist;font-weight:100 900;src:url(../fonts/Geist-Variable.woff2) format('woff2')}
+@font-face{font-family:'Geist Mono';font-weight:100 900;src:url(../fonts/GeistMono-Variable.woff2) format('woff2')}
+:root{color-scheme:light;--bg:#F4F8F7;--card:#fff;--ink:#0F172A;--mute:#5B6B78;--line:#E2EAE8;--teal:#0F766E;--tint:#E6F4F1}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Geist,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column;padding:0 max(2vw,14px)}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 0 12px}
+h1{margin:0;font-size:21px;line-height:1.15;letter-spacing:-.02em;font-weight:600;margin-right:auto}
+h1 small{display:block;font-size:13px;font-weight:400;color:var(--mute);letter-spacing:0;margin-top:3px}
+.back{font-size:13px;color:var(--teal);text-decoration:none;padding:8px 12px;border-radius:10px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.tabs{display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.tabs button{height:36px;padding:0 16px;border:0;border-radius:9px;background:none;color:var(--mute);font:500 14px Geist,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--teal);color:#fff}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:12px;padding-bottom:12px;min-height:0}
+.stage{position:relative;border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;min-height:520px}
+.dev{position:absolute;left:50%;top:50%;transform-origin:center;background:#fff;overflow:hidden}
+.dev.phone{width:390px;height:844px;border-radius:44px;box-shadow:0 0 0 10px #0F172A,0 30px 60px -20px rgba(15,23,42,.45)}
+.dev.wide{width:1440px;height:900px;border-radius:14px;box-shadow:0 0 0 1px var(--line),0 30px 60px -30px rgba(15,23,42,.45)}
+.dev iframe{display:block;width:100%;height:100%;border:0}
+.open{position:absolute;right:12px;bottom:12px;font-size:13px;color:var(--teal);text-decoration:none;background:var(--card);padding:6px 10px;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+aside{display:flex;flex-direction:column;overflow:auto;min-height:0;background:var(--card);border-radius:18px;box-shadow:inset 0 0 0 1px var(--line)}
+.card{padding:14px 16px;border-top:1px solid var(--line)}
+.card:first-child{border-top:0}
+.card h2{margin:0 0 4px;font-size:14.5px;font-weight:600}
+.card p{margin:0 0 8px;color:var(--mute);font-size:13px}
+.card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+.card li{font-size:13px;line-height:1.45;padding-left:14px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.head{padding:14px 16px;background:var(--tint);font:600 12px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+code{font:500 12.5px 'Geist Mono',monospace;background:var(--tint);color:var(--ink);padding:1px 5px;border-radius:5px;white-space:nowrap}
+.note{font-size:12.5px;color:var(--mute);padding:12px 16px;border-top:1px solid var(--line);margin:0}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}.stage{min-height:72vh}aside{overflow:visible}body,html{height:auto}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Prototipe Toko Alkes<small>Aplikasi, web, dan back-office. Klik langsung di dalam layar.</small></h1>
+  <div class="tabs" role="tablist" aria-label="Pilih prototipe">
+    <button role="tab" id="t-app" aria-selected="true" data-k="app">Aplikasi</button>
+    <button role="tab" id="t-web" aria-selected="false" data-k="web">Web</button>
+    <button role="tab" id="t-admin" aria-selected="false" data-k="admin">Back-office</button>
+  </div>
+  <a class="back" id="back" href="../index.html">← Studi kasus</a>
+</header>
+<main>
+  <div class="stage" id="stage"><div class="dev phone" id="dev"><iframe id="fr" title="Prototipe aplikasi" src="../proto/app/Main.dc.html"></iframe></div><a class="open" id="open" href="../proto/app/Main.dc.html" target="_blank" rel="noopener">Buka layar penuh ↗</a></div>
+  <aside id="notes" aria-label="Panduan demo"></aside>
+</main>
+<script>
+{
+const N = {
+  app: [['Masuk dan akun', 'Tanpa OTP: cukup nomor HP dan password.', ['Masuk: <code>0812-0000-0101</code> / <code>alkes123</code>', 'Salah password 5× akun dikunci', 'Daftar: pakai nomor lain yang valid, isi data dan password', 'Verifikasi nakes disetujui otomatis ±7 detik']],
+        ['Belanja', 'Voucher, pengiriman, jaminan, varian, jumlah, kartu toko, dan penilaian.', ['Voucher: <code>ALKES10</code>, <code>ONGKIRHEMAT</code>, <code>NAKES5</code> (khusus nakes)', 'Harga grosir: Masker Bedah 3 Ply, 10+ kotak', 'Sarung Tangan Nitril XL habis, varian wajib dipilih', 'Produk promo tidak mendapat harga grosir', 'Belum masuk lalu Beli: checkout tanpa akun']],
+        ['Bayar dan setelahnya', '', ['Cek status QRIS/VA: 1× belum masuk, 2× lunas', 'Retur: pesanan <code>INV-0015</code>, perkiraan refund Rp220.500', 'Lacak tanpa akun: <code>INV-0021</code> + email apa saja', 'Faktur pajak: centang di checkout, NPWP 15/16 digit']]],
+  web: [['Masuk dan akun', 'Akun yang sama dengan aplikasi. Masuk dan Daftar punya halaman sendiri.', ['Masuk: <code>0812-0000-0101</code> / <code>alkes123</code>', 'Lupa password lewat link email', 'Setelah masuk: menu akun → Dashboard']],
+        ['Belanja', 'Galeri di kiri, harga dan info di kanan, lalu kartu toko, spesifikasi, deskripsi, penilaian.', ['Voucher: <code>ALKES10</code>, <code>ONGKIRHEMAT</code>', 'Harga grosir: Masker Bedah 3 Ply, 10+ kotak', 'Harga partner untuk akun nakes terverifikasi', 'Favorit lewat ikon hati di foto produk']],
+        ['Bayar dan setelahnya', '', ['Cek status QRIS/VA: 1× belum masuk, 2× lunas', 'Retur dari detail pesanan yang sudah selesai', 'Lacak tanpa akun dari footer']]],
+  admin: [['Masuk staf', '', ['Masuk: <code>rafa@contoh.test</code> / <code>staf2026</code>', 'Salah password 5× akun dikunci', 'Ganti peran di kiri bawah: Admin atau Gudang']],
+          ['Yang bisa dicoba', '', ['Verifikasi: centang 3 pemeriksaan untuk menyetujui', 'Nomor seri format <code>XX-2026-00000</code>; <code>TD-2026-00418</code> sudah terjual', 'Refund di atas jumlah yang dibayar ditolak', 'Promo: diskon 1–70% · kode voucher harus unik', 'Peran Gudang: akses Tiket CS ditolak']]]
+};
+const SRC = { app:'../proto/app/Main.dc.html', web:'../proto/web.html', admin:'../proto/admin.html' };
+const TITLE = { app:'Prototipe aplikasi', web:'Prototipe web', admin:'Prototipe back-office' };
+const stage = document.getElementById('stage'), dev = document.getElementById('dev'), fr = document.getElementById('fr'), open = document.getElementById('open'), notes = document.getElementById('notes');
+if (window.self !== window.top) document.getElementById('back').style.display = 'none';
+let cur = 'app';
+const fit = () => { const pw = cur === 'app' ? 412 : 1460, ph = cur === 'app' ? 866 : 920; const k = Math.min(1, (stage.clientWidth - 24) / pw, (stage.clientHeight - 24) / ph); dev.style.transform = 'translate(-50%,-50%) scale(' + k + ')'; };
+const render = () => {
+  notes.innerHTML = '<div class="head">Panduan demo · ' + TITLE[cur].replace('Prototipe ', '') + '</div>' + N[cur].map(([h, p, li]) => '<section class="card"><h2>' + h + '</h2>' + (p ? '<p>' + p + '</p>' : '') + '<ul>' + li.map((x) => '<li>' + x + '</li>').join('') + '</ul></section>').join('') + '<p class="note">Semua data di prototipe ini contoh fiktif. Perubahan di back-office belum memengaruhi aplikasi dan web.</p>';
+};
+const pick = (k) => {
+  cur = k; dev.className = 'dev ' + (k === 'app' ? 'phone' : 'wide');
+  fr.src = SRC[k]; fr.title = TITLE[k]; open.href = SRC[k];
+  document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.k === k)));
+  render(); fit();
+  try { history.replaceState(null, '', '#' + k); } catch (e) {}
+};
+document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => pick(b.dataset.k)));
+new ResizeObserver(fit).observe(stage);
+const h = (location.hash || '').slice(1);
+pick(SRC[h] ? h : 'app');
+addEventListener('hashchange', () => { const x = location.hash.slice(1); if (SRC[x] && x !== cur) pick(x); });
+}
+</script>
+</body>
+</html>

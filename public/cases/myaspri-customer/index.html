@@ -334,6 +334,14 @@ footer{padding-block:28px;font-size:13px;color:var(--muted);position:relative;z-
   .js .fan:not(.open) .p1{transform:translate(-118%,-46%) rotate(-9deg)}
   .js .fan:not(.open) .p3{transform:translate(18%,-46%) rotate(9deg)}
 }
+
+.pcta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:14px 22px;border-radius:14px;background:var(--maroon);color:#fff;font-weight:800;font-size:15.5px;text-decoration:none;box-shadow:0 14px 30px -14px var(--maroon)}
+.pcta:hover{filter:brightness(1.08)}
+.proto-box{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#ECEEF3}
+.proto-box iframe{display:block;width:100%;height:900px;border:0}
+.proto-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.proto-tip{font-size:14px;opacity:.75;margin-top:12px}
+@media(max-width:900px){.proto-box{display:none}}
 </style>
 
 <div id="intro" aria-label="Pembuka MyAspri">
@@ -369,6 +377,7 @@ footer{padding-block:28px;font-size:13px;color:var(--muted);position:relative;z-
       <li><a href="#alur">Alur</a></li>
       <li><a href="#paket">Durasi</a></li>
       <li><a href="#promo">Promo</a></li>
+      <li><a href="#prototipe">Prototipe</a></li>
       </ul>
     <div class="ctrl" role="group" aria-label="Kontrol halaman">
       <button class="cbtn" id="snd" type="button" aria-pressed="false" aria-label="Suara mati, klik untuk menyalakan">
@@ -393,6 +402,7 @@ footer{padding-block:28px;font-size:13px;color:var(--muted);position:relative;z-
       <h1 class="split">Merancang <em>MyAspri</em>, 14 layanan dalam satu aplikasi.</h1>
       <p class="lead rv d2">MyAspri adalah platform booking jasa rumah tangga dan profesional, dari cuci setrika sampai bodyguard. Saya merancang desain aplikasinya: alur tiap layanan, tampilan layar, dan design system yang menyatukan semuanya.</p>
       <div class="badges rv d3"><span>Peran: <b>UI/UX Designer</b></span><span>Lingkup: <b>desain aplikasi customer</b></span><span>Hasil: <b>502 layar</b></span></div>
+      <a class="pcta rv d4" href="#prototipe">Coba prototipe interaktif →</a>
     </div>
     <div class="fan" id="fan" aria-label="Cuplikan tiga layar aplikasi MyAspri">
       <div class="phone p1"><img src="img/home-semua.webp" alt="Layar Semua Layanan berisi 14 ikon layanan"></div>
@@ -550,6 +560,19 @@ footer{padding-block:28px;font-size:13px;color:var(--muted);position:relative;z-
   </div>
   <div class="marquee" id="marq" aria-label="Layar 14 layanan, geser untuk melihat" style="margin-top:72px" tabindex="0"><div class="track" id="track"></div></div>
   <p class="drag-hint">← geser atau seret layar →</p>
+</section>
+
+<section id="prototipe">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">Prototipe interaktif</p>
+      <h2 class="split">Klik, geser, dan isi seperti aplikasi asli.</h2>
+      <p class="lead rv d2">Masuk, pesan layanan, bayar, sampai lacak mitra. Panduan demo di sisi kanan berisi akun, kata sandi, OTP, dan kode promo yang bisa dipakai. Semua data di dalamnya contoh.</p>
+    </div>
+    <div class="proto-box rv"><iframe src="about:blank" data-src="prototipe/index.html" title="Prototipe aplikasi MyAspri Customer"></iframe></div>
+    <div class="proto-row"><a class="pcta" href="prototipe/index.html" target="_blank" rel="noopener">Buka prototipe layar penuh ↗</a></div>
+    <p class="proto-tip">Akun demo: <b>hakim@email.com</b> / <b>Aspri123</b> · OTP <b>123456</b> · promo <b>ASPRIBARU20</b>, <b>HEMAT15</b></p>
+  </div>
 </section>
 
 <section class="band contact" id="kontak" hidden aria-hidden="true" style="display:none">
@@ -794,4 +817,5 @@ document.addEventListener('fullscreenchange',function(){toast(document.fullscree
 })();
 </script>
 
+<script>(()=>{const f=document.querySelector('#prototipe iframe');if(!f)return;const go=()=>{if(f.src.endsWith('about:blank')&&innerWidth>900)f.src=f.dataset.src;};new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){go();o.disconnect();}},{rootMargin:'600px'}).observe(f);})();</script>
 </html>
