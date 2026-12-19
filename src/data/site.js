@@ -6,7 +6,7 @@ export const site = {
   name: 'Lukmanul Hakim',
   nickname: 'Bogeng',
   handle: 'hakimwertu',
-  photo: '/media/profile.jpg',
+  photo: '/media/profile-2026.jpg',
   roles: ['UI/UX Designer', 'Frontend Developer', 'Pembuat Ikon 3D'],
   katakana: 'ルクマヌル・ハキム',
   nicknameKana: 'ボゲン',
@@ -22,7 +22,7 @@ export const site = {
     email: 'hakimwertu@gmail.com',
     whatsapp: '6289515742694', // format internasional untuk wa.me
     whatsappDisplay: '0895-1574-2694',
-    linkedin: 'https://www.linkedin.com/in/lukmanul-hakim-158858409',
+    linkedin: 'https://www.linkedin.com/in/hakimwertu',
     instagram: 'https://www.instagram.com/hakimwertu',
   },
 

@@ -35,7 +35,7 @@ export const FOCUS = {
   "/media/album/siaga-2.webp": "50% 62%",
   "/media/album/siaga-3.webp": "50% 43%",
   "/media/idcard-asianta.webp": "49% 34%",
-  "/media/profile.jpg": "50% 33%",
+  "/media/profile-2026.jpg": "50% 33%",
   "/media/album/pondok-pelantikan-1.webp": "50% 62%",
   "/media/album/pondok-pg-panggung.webp": "50% 62%",
 };
