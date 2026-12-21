@@ -544,7 +544,11 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border
 .brands span{width:84px;height:48px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
 .brands img{max-width:62px;max-height:26px;object-fit:contain}
 .marq.wide img{width:330px;aspect-ratio:1440/900;border-radius:12px;border:1px solid var(--line);object-position:top left}
-.pmodal .devc{width:min(1400px,96vw)!important;height:92vh!important;border-radius:18px!important;padding:0!important;transform:none!important;background:#F4F8F7!important;overflow:hidden}.pmodal iframe{border-radius:0!important}</style>
+.pmodal .devc{width:min(1400px,96vw)!important;height:min(92vh,92dvh)!important;margin:0!important;border-radius:18px!important;padding:0!important;transform:none!important;background:#F4F8F7!important;overflow:hidden}.pmodal iframe{border-radius:0!important}
+/* ruang demo: modal selalu di tengah dan muat layar */
+.pmodal .side,#pmSide{display:none!important}
+.pmodal .devc{margin:0!important;height:min(92vh,92dvh)!important;width:min(1400px,calc(100vw - 140px))!important}
+</style>
 </head>
 <body class="locked">
 <div class="bgp" aria-hidden="true"></div>

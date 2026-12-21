@@ -279,7 +279,7 @@ section { position: relative; }
 .jendela .bar button { height: 36px; padding: 0 14px; border-radius: 99px; background: #ffffff14; font-size: 13px; font-weight: 560; display: inline-flex; align-items: center; gap: 7px; } .jendela .bar button:hover { background: #ffffff26; }
 .jendela .bar .tutup { width: 36px; padding: 0; justify-content: center; }
 .jendela .lompat { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; } .jendela .lompat button { white-space: nowrap; height: 30px; font-size: 12px; }
-.jendela .badan { flex: 1; position: relative; display: grid; place-items: center; overflow: hidden; }
+.jendela .badan { flex: 1; position: relative; display: grid; place-items: center; overflow: hidden; grid-template: minmax(0, 1fr) / minmax(0, 1fr); min-height: 0; }
 .jendela iframe { border: 0; background: #fff; transform-origin: top left; }
 .jendela .hp-bingkai { transform-origin: center; border-radius: 46px; padding: 10px; background: #0b0b0c; box-shadow: 0 0 0 1.5px #ffffff26, 0 40px 80px -30px #000; position: relative; }
 .jendela .hp-bingkai iframe { border-radius: 36px; display: block; }
