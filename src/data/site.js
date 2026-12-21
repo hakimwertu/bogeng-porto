@@ -36,7 +36,7 @@ export const site = {
   // angka ringkas, dihitung dari SEMUA proyek (bukan satu proyek saja)
   stats: [
     { value: 17, suffix: '', label: 'proyek, dari tugas semester 2 sampai proyek nyata waktu magang' },
-    { value: 2075, suffix: '', label: 'layar aplikasi yang saya rancang (AspriPay, MyAspri, ILG Driver, Toko Alkes, Sekolah MyAspri)' },
+    { value: 2106, suffix: '', label: 'layar aplikasi yang saya rancang (AspriPay, MyAspri, ILG Driver, Toko Alkes, Sekolah MyAspri)' },
     { value: 446, suffix: '', label: 'ikon 3D yang saya buat satu per satu' },
     { value: 7, suffix: '', label: 'proyek nyata dari magang, untuk masyarakat dan staf perusahaan' },
   ],
@@ -71,7 +71,7 @@ export const site = {
     { when: 'Magang', title: 'MyAspri Mitra', role: 'UI/UX designer · proyek nyata', d: 'Aplikasi kerja untuk mitra MyAspri: terima pesanan, kerjakan, sampai penghasilan cair. Saya merancang 524 layar terang & gelap dan 94 ikon 3D.' },
     { when: 'Magang', title: 'ILG Driver', role: 'UI/UX designer · proyek nyata', d: 'Aplikasi kerja harian driver penjemput limbah B3. Tampilannya saya rombak total dengan alur yang tetap, supaya driver tidak perlu belajar ulang.' },
     { when: 'Magang', title: 'Toko Alkes', role: 'UI/UX designer · proyek nyata', d: 'Toko alat kesehatan dengan tiga pintu: aplikasi, web e-commerce, dan back-office staf. Saya merancang alur baru dan desain semuanya, 567 layar dan kondisi, plus 118 ikon 3D.' },
-    { when: 'Magang', title: 'Sistem Sekolah MyAspri', role: 'UI/UX designer · proyek nyata', d: 'Sistem sekolah digital SMK MyAspri dari PRD sampai prototipe: web sekolah, App Wali Murid, App Guru, Panel Administrasi, Panel Kesiswaan, dan Dashboard Kepala Sekolah. Saya merancang 270 layar, 63 ikon & objek 3D, dan prototipe HTML-nya.' },
+    { when: 'Magang', title: 'Sistem Sekolah MyAspri', role: 'UI/UX designer · proyek nyata', d: 'Sistem sekolah digital SMK MyAspri dari PRD sampai prototipe: web sekolah, App Wali Murid, App Guru, Panel Administrasi, Panel Kesiswaan, Dashboard Kepala Sekolah, dan App Kios Absensi. Saya merancang 301 layar, 63 ikon & objek 3D, dan prototipe HTML-nya.' },
   ],
 
   // ID card magang (section lanyard di beranda)
@@ -81,7 +81,7 @@ export const site = {
     card: '/media/idcard-asianta.webp',
     strap: 'PT TEKNOLOGI ASIANTA GROUP',
     text: 'Magang saya 4 bulan, 24 Agustus sampai 24 Desember 2026: dua bulan di PT Indonesia Lestari Group, lalu dipindah ke PT Teknologi Asianta Group dengan manager yang sama. Untuk pertama kalinya yang saya kerjakan bukan tugas kuliah. Peran utama saya UI/UX designer: merancang alur dan desain aplikasi yang dipakai masyarakat untuk bayar dan pesan jasa, serta dipakai staf perusahaan untuk kerja tiap hari, sampai sistem digital untuk sekolah. Untuk web AspriPay, saya juga membangun frontend-nya. Dibimbing Reynaldi Aznan (Kepala IT) dan diarahkan manager Budi Nuari Perdana, S.E.',
-    points: ['AspriPay: redesain aplikasi, 128 ikon 3D, dan frontend web', 'MyAspri Mitra & Customer: lebih dari 1.000 layar', 'ILG Driver & Toko Alkes: aplikasi driver, toko online, dan back-office staf', 'Sistem Sekolah MyAspri: 6 produk, 270 layar, dan prototipe HTML', 'Desain grafis: paper bag (sudah dicetak), seragam mitra, flyer, dan sertifikat'],
+    points: ['AspriPay: redesain aplikasi, 128 ikon 3D, dan frontend web', 'MyAspri Mitra & Customer: lebih dari 1.000 layar', 'ILG Driver & Toko Alkes: aplikasi driver, toko online, dan back-office staf', 'Sistem Sekolah MyAspri: 7 produk, 301 layar, dan prototipe HTML', 'Desain grafis: paper bag (sudah dicetak), seragam mitra, flyer, dan sertifikat'],
   },
 
   // "Toolkit" (tidak ditampilkan lagi di beranda, dipakai di tempat lain bila perlu)

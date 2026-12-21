@@ -492,7 +492,7 @@
       "id": "seed-sistem-sekolah",
       "slug": "sistem-sekolah",
       "title": "Sistem Sekolah MyAspri",
-      "description": "Ekosistem digital SMK MyAspri dari PRD sampai prototipe: web sekolah, aplikasi wali murid, aplikasi guru, panel administrasi, panel kesiswaan, dan dashboard kepala sekolah yang membaca satu data yang sama.",
+      "description": "Ekosistem digital SMK MyAspri dari PRD sampai prototipe: web sekolah, aplikasi wali murid, aplikasi guru, panel administrasi, panel kesiswaan, dashboard kepala sekolah, dan kios absensi yang membaca satu data yang sama.",
       "date": "2026-12-17",
       "tags": [
         "Proyek nyata",
@@ -516,7 +516,7 @@
       ],
       "group": "magang",
       "when": "Magang 2026",
-      "role": "UI/UX designer: 6 produk, 270 layar, 63 ikon & objek 3D, dan prototipe HTML",
+      "role": "UI/UX designer: 7 produk, 301 layar, 63 ikon & objek 3D, dan prototipe HTML",
       "tools": "Figma · AI untuk ikon 3D & prototipe"
     }
   ],
