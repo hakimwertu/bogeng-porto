@@ -1,5 +1,6 @@
 import { useEffect, useState, useSyncExternalStore, createContext, useContext } from 'react';
 import { sfx } from './sound';
+import { music } from './music';
 import { ls } from './safeStorage';
 
 export const AppCtx = createContext({ started: false });
@@ -11,6 +12,11 @@ export function useSfx() {
     () => `${sfx.enabled}|${sfx.preset}`,
   );
   return sfx;
+}
+
+export function useMusic() {
+  useSyncExternalStore(music.subscribe, music.snapshot);
+  return music;
 }
 
 export function useMedia(q) {

@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { sfx } from './lib/sound';
+import { music } from './lib/music';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { AppCtx } from './lib/hooks';
 import { ToastProvider } from './components/Toast';
@@ -30,6 +31,10 @@ export default function App() {
   const skipIntro = typeof location !== 'undefined' && new URLSearchParams(location.search).has('nointro');
   const [started, setStarted] = useState(bare || skipIntro);
   const enter = () => setStarted(true);
+
+  // lagu latar: mulai setelah intro, diam selama studi kasus dibuka
+  useEffect(() => music.set('active', started), [started]);
+  useEffect(() => music.set('hold', bare), [bare]);
 
   // whoosh tiap pindah halaman (seperti transisi di video referensi)
   useEffect(() => {

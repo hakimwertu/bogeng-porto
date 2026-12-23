@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { smoothScrollTo } from '../lib/scrollTo';
 import { AnimatePresence, motion } from 'framer-motion';
 import { site } from '../data/site';
-import { useMedia, useSfx, useTheme } from '../lib/hooks';
+import { useMedia, useMusic, useSfx, useTheme } from '../lib/hooks';
 import { LiquidNavbar } from '@/components/ui/liquid-glass-navbar';
 import { toggleFullscreen } from '../lib/fullscreen';
 
@@ -41,6 +41,8 @@ const goContact = () => smoothScrollTo('#kontak');
 
 export default function Nav() {
   const sfx = useSfx();
+  const music = useMusic();
+  const song = music.on && sfx.enabled;
   const [theme, toggleTheme] = useTheme();
   const [open, setOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
@@ -66,12 +68,13 @@ export default function Nav() {
     return () => removeEventListener('scroll', fn);
   }, []);
 
-  // pintasan keyboard: M = suara, T = tema
+  // pintasan keyboard: M = suara, L = lagu, T = tema
   useEffect(() => {
     const k = (e) => {
       if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === 'm' || e.key === 'M') sfx.toggle();
+      if (e.key === 'l' || e.key === 'L') music.toggle();
       if (e.key === 't' || e.key === 'T') {
         sfx.theme(theme === 'dark' ? 'light' : 'dark');
         toggleTheme({ currentTarget: document.querySelector('.theme-btn') });
@@ -128,6 +131,19 @@ export default function Nav() {
               </span>
             </button>
           </div>
+
+          <button
+            className={`icon-btn song-btn ${song ? 'is-on' : ''}`}
+            onClick={() => { music.toggle(); sfx.click(); }}
+            aria-pressed={song}
+            aria-label={song ? 'Matikan lagu (L)' : 'Putar lagu (L)'}
+            title={song ? 'Matikan lagu (L)' : 'Putar lagu (L)'}
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M9 17.5V6l10-2v11.5" /><circle cx="6.6" cy="17.5" r="2.4" /><circle cx="16.6" cy="15.5" r="2.4" />
+              {!song && <path d="M4 4l16 16" />}
+            </svg>
+          </button>
 
           <button className="icon-btn hide-sm" onClick={() => toggleFullscreen()} aria-label="Layar penuh (F)" title="Layar penuh (F)">
             <span className="fs-ic" aria-hidden="true" />

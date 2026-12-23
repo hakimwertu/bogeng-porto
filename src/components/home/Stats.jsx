@@ -40,7 +40,7 @@ export default function Stats() {
     <section className="about2 section">
       <p className="eyebrow mono"><span>01</span> Tentang saya</p>
       <div className="about-grid">
-        <ScrollWords text={site.bio} className="about-text" highlight={['informasi', 'sinematik', 'tipografi', 'hidup', 'boring']} />
+        <ScrollWords text={site.bio} className="about-text" highlight={['cerita', 'menghidupkannya', 'sinematik', 'tipografi', 'asyik', 'boring']} />
         <AboutVisual />
       </div>
       <div className="stats">

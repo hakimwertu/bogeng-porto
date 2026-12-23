@@ -49,7 +49,7 @@ export default function Footer() {
         <DoodleCrewFooter
           wordmark="BOGENG"
           brand={`${site.nickname} · ${site.name}`}
-          blurb={site.headline + ' Web ini saya rancang sendiri, lengkap dengan animasi dan suaranya.'}
+          blurb={site.headline + ' Web ini juga saya rancang, lengkap dengan animasi dan suaranya.'}
           tagline="Klik karakternya, mereka mau ngobrol :)"
           palette={{ background: 'var(--bg)', ink: 'var(--fg)', accent: 'var(--accent)' }}
           serifFamily="var(--f-serif)"

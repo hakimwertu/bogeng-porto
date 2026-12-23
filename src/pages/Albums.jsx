@@ -12,12 +12,16 @@ import { useEffect, useState } from 'react';
 import { fmtDate } from '../lib/hooks';
 import { sfx } from '../lib/sound';
 
+// foto yang melayang: momen saja. Dari desain grafis cukup mockup paper bag.
+const BAG = '/cases/desain-grafis/img/bag-paper-bag-mockup-myaspri-x-aspripay.webp';
+const floats = (u) => u && (!u.startsWith('/cases/desain-grafis/') || u === BAG);
+
 export default function Albums() {
   const { items: albums, loading } = useCollection('albums');
   const { items: photos } = useCollection('photos');
   return (
     <PageWrap className="albums-page">
-      <ScatterField images={[...new Set([...albums.map((a) => a.cover_url), ...photos.map((p) => p.url)].filter(Boolean))]}>
+      <ScatterField images={[...new Set([...albums.map((a) => a.cover_url), ...photos.map((p) => p.url)].filter(floats))]}>
         <p className="eyebrow mono"><span>{String(albums.length).padStart(2, '0')}</span> Album</p>
         <h1 className="h1">
           <BounceText text="Album" className="display" /> <SplitReveal text="& momen" className="serif it" delay={0.25} />

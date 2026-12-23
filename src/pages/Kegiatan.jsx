@@ -7,6 +7,7 @@ import BounceText from '../components/BounceText';
 import Typewriter from '../components/Typewriter';
 import Img from '../components/Img';
 import { site } from '../data/site';
+import Lightbox from '../components/Lightbox';
 import { focusStyle } from '../lib/focus';
 import { sfx } from '../lib/sound';
 import ActivityWall from '../components/kegiatan/ActivityWall';
@@ -16,6 +17,7 @@ export default function Kegiatan() {
   const all = site.activities || [];
   const tags = ['Semua', ...new Set(all.map((a) => a.tag))];
   const [tag, setTag] = useState('Semua');
+  const [lb, setLb] = useState(null); // { items, i }: foto dibuka dengan rasio aslinya
   const list = all.filter((a) => tag === 'Semua' || a.tag === tag);
 
   return (
@@ -76,16 +78,23 @@ export default function Kegiatan() {
             </div>
             {a.photos?.length > 0 && (
               <div className="kg-media">
-                {a.photos.slice(0, 2).map((src) => (
-                  <Link key={src} to={a.album ? `/album/${a.album}` : '#'} data-cursor="Lihat" style={{ '--bg': `url(${src})` }}>
+                {a.photos.slice(0, 2).map((src, k) => (
+                  <button
+                    key={src}
+                    type="button"
+                    data-cursor="Perbesar"
+                    aria-label={`Buka foto ${k + 1}: ${a.title}`}
+                    onClick={() => { setLb({ items: a.photos.map((u) => ({ id: u, url: u, caption: a.title })), i: k }); sfx.click(); }}
+                  >
                     <Img src={src} alt={a.title} style={focusStyle(src)} />
-                  </Link>
+                  </button>
                 ))}
               </div>
             )}
           </motion.article>
         ))}
       </section>
+      <Lightbox items={lb?.items || []} index={lb ? lb.i : null} onClose={() => setLb(null)} onIndex={(i) => setLb((v) => v && { ...v, i })} />
     </PageWrap>
   );
 }

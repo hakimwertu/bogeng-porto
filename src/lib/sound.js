@@ -60,6 +60,10 @@ class SoundEngine {
       this.loadSamples();
     }
     if (this.ctx.state === 'suspended') await this.ctx.resume();
+    if (this.ctx.state === 'running' && !this._on) {
+      this._on = true;
+      this.notify(); // audio siap: lagu latar ikut mulai
+    }
   }
 
   async loadSamples() {

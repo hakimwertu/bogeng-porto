@@ -4,6 +4,7 @@ import GlassFolder from '@/components/ui/glass-folder-cards';
 import { resolveUrl } from '../lib/store';
 import { fmtDate, useThemeName, useMedia } from '../lib/hooks';
 import { sfx } from '../lib/sound';
+import { DESAIN_ALBUM, DESAIN_SEMUA } from '../data/desain';
 
 /** Satu album = satu folder kaca. Sampul di panel belakang, foto-foto jadi file yang menyebar saat dibuka. */
 export default function AlbumFolder({ album, photos, i = 0 }) {
@@ -34,7 +35,7 @@ export default function AlbumFolder({ album, photos, i = 0 }) {
     <div className="album-folder">
       <GlassFolder
         label={album.title}
-        meta={[album.date && fmtDate(album.date, { month: 'short', year: 'numeric' }), `${photos.length} foto`].filter(Boolean).join(' · ')}
+        meta={[album.date && fmtDate(album.date, { month: 'short', year: 'numeric' }), album.id === DESAIN_ALBUM ? `${DESAIN_SEMUA.length} desain & mockup` : `${photos.length} foto`].filter(Boolean).join(' · ')}
         tone={theme === 'light' ? 'light' : 'dark'}
         art={theme === 'light' ? 'glacier' : 'ember'}
         seed={i * 7 + 3}

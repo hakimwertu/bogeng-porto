@@ -35,11 +35,11 @@ export default function SoundHint() {
           <span className={`eq ${sfx.enabled ? 'is-on-eq' : ''}`} aria-hidden="true"><i /><i /><i /><i /></span>
           {fine ? (
             <>
-              {sfx.enabled ? <span>Suara aktif · tekan <kbd>M</kbd> untuk mute</span> : <span>Suara mati · tekan <kbd>M</kbd> untuk menyalakan</span>}
+              {sfx.enabled ? <span>Suara aktif · tekan <kbd>M</kbd> untuk mute · <kbd>L</kbd> lagu</span> : <span>Suara mati · tekan <kbd>M</kbd> untuk menyalakan</span>}
               {first && <span className="muted"> · <kbd>F</kbd> layar penuh</span>}
             </>
           ) : (
-            <span>{sfx.enabled ? 'Suara aktif · ketuk 🔊 untuk mute' : 'Suara mati'}</span>
+            <span>{sfx.enabled ? 'Suara aktif · ketuk ikon nada untuk lagu' : 'Suara mati'}</span>
           )}
         </motion.div>
       )}

@@ -7,14 +7,14 @@ export const site = {
   nickname: 'Bogeng',
   handle: 'hakimwertu',
   photo: '/media/profile-2026.jpg',
-  roles: ['UI/UX Designer', 'Frontend Developer', 'Pembuat Ikon 3D'],
+  roles: ['UI/UX Designer', 'Frontend Developer', 'Desainer Ikon 3D'],
   katakana: 'ルクマヌル・ハキム',
   nicknameKana: 'ボゲン',
   location: 'Pekanbaru, Riau',
   intro: 'halo, saya Bogeng.',
   headline: 'Membuat informasi enak dilihat, bukan cuma dibaca.',
   bio:
-    'Informasi lebih mudah sampai kalau tampilannya menarik. Karena itu saya meramu gaya sinematik, tipografi, dan animasi yang hidup ke dalam web dan aplikasi, supaya tidak boring :)',
+    'Setiap desain punya cerita. Saya menghidupkannya lewat gaya sinematik, tipografi, dan animasi di web dan aplikasi, supaya asyik dijelajahi dan tidak boring :)',
   availability: 'Terbuka untuk proyek & kolaborasi',
   timezone: 'Asia/Jakarta',
   cv: '', // ✎ taruh file CV di public/cv.pdf lalu isi '/cv.pdf' → tombol "Unduh CV" muncul otomatis
@@ -37,7 +37,7 @@ export const site = {
   stats: [
     { value: 17, suffix: '', label: 'proyek, dari tugas semester 2 sampai proyek nyata waktu magang' },
     { value: 2106, suffix: '', label: 'layar aplikasi yang saya rancang (AspriPay, MyAspri, ILG Driver, Toko Alkes, Sekolah MyAspri)' },
-    { value: 446, suffix: '', label: 'ikon 3D yang saya buat satu per satu' },
+    { value: 446, suffix: '', label: 'ikon 3D custom untuk lima produk' },
     { value: 7, suffix: '', label: 'proyek nyata dari magang, untuk masyarakat dan staf perusahaan' },
   ],
 
@@ -46,7 +46,7 @@ export const site = {
   services: [
     { t: 'Desain UI/UX Aplikasi', d: 'Punya ide aplikasi tapi bingung bentuknya? Kita susun alurnya bersama, lalu saya rapikan sampai layar final terang & gelap yang siap dikerjakan developer.', kind: 'shirt', color: '#48CAE4', dark: '#c9b38f', tag: '01', details: ['User flow', 'Wireframe', 'Layar final', 'Mode terang & gelap'] },
     { t: 'Redesain Total', d: 'Aplikasimu sudah jalan tapi tampilannya terasa ketinggalan zaman? Saya ganti wajahnya dengan alur yang tetap, jadi penggunamu tidak perlu belajar ulang.', kind: 'hoodie', color: '#e2563b', dark: '#7a2a36', tag: '02', details: ['Audit tampilan lama', 'Alur tetap sama', 'Komponen baru'] },
-    { t: 'Ikon 3D Custom', d: 'Ikon biasa gampang dilupakan. Ikon 3D yang dibuat satu per satu membuat produkmu punya karakter sendiri.', kind: 'tee', color: '#FFC300', dark: '#e8c48f', tag: '03', details: ['Dibuat satu per satu', 'Gaya konsisten', 'Siap pakai di aplikasi'] },
+    { t: 'Ikon 3D Custom', d: 'Ikon biasa gampang dilupakan. Ikon 3D dengan satu gaya yang konsisten membuat produkmu punya karakter sendiri.', kind: 'tee', color: '#FFC300', dark: '#e8c48f', tag: '03', details: ['Dirancang khusus', 'Gaya konsisten', 'Siap pakai di aplikasi'] },
     { t: 'Web Profil & Landing Page', d: 'Web yang membuat orang betah scroll: ada animasi dan suaranya, tapi tetap ringan dan mudah diperbarui.', kind: 'jacket', color: '#0077B6', dark: '#2f3b52', tag: '04', details: ['React + Vite', 'Animasi & suara', 'Deploy ke Vercel'] },
     { t: 'Design System', d: 'Warna, huruf, dan komponen yang rapi, supaya tim tidak membuat ulang tombol yang sama terus-menerus.', kind: 'knit', color: '#90E0EF', dark: '#5b4a3f', tag: '05', details: ['Token warna & tipografi', 'Komponen', 'Dokumentasi'] },
     { t: 'Prototipe Interaktif', d: 'Sebelum keluar biaya untuk ngoding, uji dulu idenya lewat prototipe yang bisa diklik seperti aplikasi sungguhan.', kind: 'coat', color: '#023E8A', dark: '#3d1f27', tag: '06', details: ['Bisa diklik', 'Uji ide lebih cepat', 'Animasi transisi'] },
@@ -65,7 +65,7 @@ export const site = {
     { when: 'Semester 4', title: 'Rencana Proyek Coffee Shop', role: 'Project manager · Kelompok 5', d: 'Sebelum dibangun, direncanakan dulu: jadwal 18 minggu, risiko, sampai hitungan untung-ruginya. Saya menjadi project manager-nya.' },
     { when: 'Semester 4', title: 'EcoPack AI', role: 'Data mining · Kelompok 3', d: 'Bisakah mesin membedakan botol, kaca, kaleng, dan karton hanya dari foto? Model kami tepat 80%. Saya memegang model dan dashboard-nya.' },
     { when: 'Semester 4', title: 'FreshWrap', role: 'Kewirausahaan · Kelompok 4', d: 'Ide bisnis paket bahan masak siap pakai untuk orang sibuk. Kami bertanya langsung ke calon pembeli dulu, baru menghitung modal dan kapan balik modal.' },
-    { when: 'Magang · Agu – Des 2026', title: 'PT Indonesia Lestari Group → PT Teknologi Asianta Group', role: 'UI/UX designer · frontend web AspriPay', d: 'Dua bulan di PT Indonesia Lestari Group, lalu dipindah ke PT Teknologi Asianta Group dengan manager yang sama. Di sini saya pertama kali mengerjakan proyek nyata: merancang alur dan desain aplikasi yang dipakai masyarakat dan staf perusahaan, serta membangun frontend web AspriPay. Pembimbing: Reynaldi Aznan (Kepala IT), manager: Budi Nuari Perdana, S.E.' },
+    { when: 'Magang · Agu – Des 2026', title: 'PT Indonesia Lestari Group', role: 'UI/UX designer · frontend web AspriPay', d: 'Magang empat bulan, dengan penugasan sementara satu bulan di PT Teknologi Asianta Group, perusahaan dalam grup yang sama. Di sini saya pertama kali mengerjakan proyek nyata: merancang alur dan desain aplikasi yang dipakai masyarakat dan staf perusahaan, serta membangun frontend web AspriPay. Pembimbing: Reynaldi Aznan (Kepala IT), manager: Budi Nuari Perdana, S.E.' },
     { when: 'Magang', title: 'AspriPay', role: 'UI/UX designer · frontend web', d: 'Dompet digital untuk bayar dan isi ulang. Saya merancang ulang seluruh tampilan aplikasinya, membuat 128 ikon 3D, dan membangun frontend web AspriPay.' },
     { when: 'Magang', title: 'MyAspri Customer', role: 'UI/UX designer · proyek nyata', d: 'Aplikasi untuk memesan jasa rumah tangga, dari cuci setrika sampai bodyguard. Saya merancang alur dan 502 layarnya.' },
     { when: 'Magang', title: 'MyAspri Mitra', role: 'UI/UX designer · proyek nyata', d: 'Aplikasi kerja untuk mitra MyAspri: terima pesanan, kerjakan, sampai penghasilan cair. Saya merancang 524 layar terang & gelap dan 94 ikon 3D.' },
@@ -76,12 +76,12 @@ export const site = {
 
   // ID card magang (section lanyard di beranda)
   internship: {
-    company: 'PT Teknologi Asianta Group',
+    company: 'PT Indonesia Lestari Group',
     role: 'UI/UX Designer',
     card: '/media/idcard-asianta.webp',
     strap: 'PT TEKNOLOGI ASIANTA GROUP',
-    text: 'Magang saya 4 bulan, 24 Agustus sampai 24 Desember 2026: dua bulan di PT Indonesia Lestari Group, lalu dipindah ke PT Teknologi Asianta Group dengan manager yang sama. Untuk pertama kalinya yang saya kerjakan bukan tugas kuliah. Peran utama saya UI/UX designer: merancang alur dan desain aplikasi yang dipakai masyarakat untuk bayar dan pesan jasa, serta dipakai staf perusahaan untuk kerja tiap hari, sampai sistem digital untuk sekolah. Untuk web AspriPay, saya juga membangun frontend-nya. Dibimbing Reynaldi Aznan (Kepala IT) dan diarahkan manager Budi Nuari Perdana, S.E.',
-    points: ['AspriPay: redesain aplikasi, 128 ikon 3D, dan frontend web', 'MyAspri Mitra & Customer: lebih dari 1.000 layar', 'ILG Driver & Toko Alkes: aplikasi driver, toko online, dan back-office staf', 'Sistem Sekolah MyAspri: 7 produk, 301 layar, dan prototipe HTML', 'Desain grafis: paper bag (sudah dicetak), seragam mitra, flyer, dan sertifikat'],
+    text: 'Magang saya 4 bulan, 24 Agustus sampai 24 Desember 2026, di PT Indonesia Lestari Group. Pada 24 Oktober sampai 24 November saya ditugaskan sementara ke PT Teknologi Asianta Group, perusahaan dalam grup yang sama, lalu kembali ke ILG. Untuk pertama kalinya yang saya kerjakan bukan tugas kuliah. Peran utama saya UI/UX designer: merancang alur dan desain aplikasi yang dipakai masyarakat untuk bayar dan pesan jasa, serta dipakai staf perusahaan untuk kerja tiap hari, sampai sistem digital untuk sekolah. Untuk web AspriPay, saya juga membangun frontend-nya. Dibimbing Reynaldi Aznan (Kepala IT) dan diarahkan manager Budi Nuari Perdana, S.E.',
+    points: ['AspriPay: redesain aplikasi, 128 ikon 3D, dan frontend web', 'MyAspri Mitra & Customer: lebih dari 1.000 layar', 'ILG Driver & Toko Alkes: aplikasi driver, toko online, dan back-office staf', 'Sistem Sekolah MyAspri: 7 produk, 301 layar, dan prototipe HTML', 'Desain grafis: paper bag (sudah dicetak), seragam mitra, flyer, sertifikat, dan kaos, kartu nomor, serta spanduk Touring 3 ILG'],
   },
 
   // "Toolkit" (tidak ditampilkan lagi di beranda, dipakai di tempat lain bila perlu)
@@ -185,16 +185,16 @@ export const site = {
       album: 'seed-album-sertifikat', project: 'coffee-insights', photos: ['/media/album/sertifikat-powerbi.webp'],
     },
     {
-      tag: 'Magang', when: '24 Agu – 19 Okt 2026', title: 'Magang di PT Indonesia Lestari Group', short: 'ILG',
-      role: 'Dua bulan pertama · Sungai Pinang',
-      d: 'Mulai 24 Agustus 2026. Membangun frontend web AspriPay, menyusun alur aplikasi mobile-nya, review UI/UX, lalu mendesain aplikasi MyAspri Mitra sampai redesign V2 MyAspri Customer.',
+      tag: 'Magang', when: '24 Agu – 24 Des 2026', title: 'Magang di PT Indonesia Lestari Group', short: 'ILG',
+      role: 'Tempat magang utama · Sungai Pinang',
+      d: 'Magang penuh dari 24 Agustus sampai 24 Desember 2026, dengan satu bulan penugasan ke PT Teknologi Asianta Group di tengahnya. Merancang ILG Driver dan Toko Alkes, membangun frontend web AspriPay, serta membuat desain kaos, kartu nomor, dan spanduk Touring 3.',
       people: ['Reynaldi Aznan · pembimbing, Kepala IT', 'Budi Nuari Perdana, S.E. · manager'],
       project: 'aspripay', album: 'seed-album-magang', photos: ['/media/album/magang-ilg-tim.webp', '/media/album/magang-ilg-meeting.webp'],
     },
     {
-      tag: 'Magang', when: '20 Okt – 24 Des 2026', title: 'Lanjut di PT Teknologi Asianta Group', short: 'TAG',
-      role: 'Dua bulan berikutnya · manager yang sama',
-      d: 'Mulai 20 Oktober 2026 dipindah ke PT Teknologi Asianta Group, sampai magang selesai 24 Desember 2026. Mendesain V2 AspriPay, MyAspri Mitra, ILG Driver, Toko Alkes, dan Sistem Sekolah MyAspri, membuat app screenshots untuk toko aplikasi, landing page OMA, sampai poster dan sertifikat.',
+      tag: 'Magang', when: '24 Okt – 24 Nov 2026', title: 'Penugasan sementara di PT Teknologi Asianta Group', short: 'TAG',
+      role: 'Satu bulan, on-site di Tangerang · pimpinan yang sama',
+      d: 'Ditugaskan sementara dari PT Indonesia Lestari Group, lalu kembali ke ILG sampai magang selesai. Proyek milik TAG yang saya kerjakan selama magang: AspriPay, MyAspri Mitra & Customer, Sistem Sekolah MyAspri, landing page OMA, serta poster dan sertifikat.',
       people: ['Reynaldi Aznan · pembimbing, Kepala IT', 'Budi Nuari Perdana, S.E. · manager'],
       project: 'myaspri-mitra', album: 'seed-album-magang', photos: ['/media/album/magang-potret.webp', '/media/album/magang-tag-kantor.webp', '/media/idcard-asianta.webp'],
     },
@@ -203,6 +203,16 @@ export const site = {
 
 
   // Suara ketikan. Lihat public/sfx/README.txt untuk memakai rekaman sendiri.
+  // lagu latar asli. Ganti lagu: taruh MP3 di public/sfx lalu ubah nama filenya di sini.
+  // Kalau pakai lagu lain, hapus baris `loop` supaya diputar utuh dari awal sampai akhir.
+  music: {
+    light: '/sfx/lagu-cerah.mp3',
+    dark: '/sfx/lagu-gelap.mp3',
+    loop: [0.12, 72], // [mulai, panjang] dalam detik: bagian yang diulang tanpa jeda
+    volume: 0.24,
+    autoplay: false, // lagu baru menyala saat tombolnya ditekan; true = menyala sendiri setelah intro
+  },
+
   sfx: {
     // 'sample' = bunyi tuts asli yang dipotong dari video referensi (public/sfx/key-*.wav)
     defaultPreset: 'sample', // 'sample' | 'thock' | 'clicky' | 'typewriter'

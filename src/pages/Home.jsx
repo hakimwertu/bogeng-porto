@@ -16,6 +16,7 @@ import { fmtDate, useThemeName } from '../lib/hooks';
 import { useCollection } from '../lib/store';
 import { sfx } from '../lib/sound';
 import { site } from '../data/site';
+import { DESAIN_ALBUM, DESAIN_SEMUA } from '../data/desain';
 
 function Work() {
   const { items } = useCollection('projects');
@@ -71,7 +72,7 @@ function AlbumStrip() {
     return {
       key: a.id,
       label: a.title,
-      meta: `${fmtDate(a.date, { month: 'short', year: 'numeric' })} · ${ph.length} foto`,
+      meta: [a.date && fmtDate(a.date, { month: 'short', year: 'numeric' }), a.id === DESAIN_ALBUM ? `${DESAIN_SEMUA.length} desain` : `${ph.length} foto`].filter(Boolean).join(' · '),
       art: theme === 'light' ? 'aurora' : 'dusk',
       files: (ph.length ? ph : [{ id: 'cover', url: a.cover_url, caption: 'Sampul' }]).slice(-6).map((p) => ({
         name: p.caption || 'Foto',

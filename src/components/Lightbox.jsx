@@ -36,10 +36,17 @@ function Photo({ src, alt }) {
   );
 }
 
-export default function Lightbox({ items, index, onClose: close, onIndex }) {
+export default function Lightbox({ items, index, onClose: close, onIndex, strip = false }) {
   const onClose = close;
   const open = index != null && items[index];
   const touch = useRef(null);
+  const row = useRef(null);
+  // deretan gambar kecil: yang aktif selalu di tengah
+  useEffect(() => {
+    const r = row.current;
+    const el = r?.children[index];
+    if (el) r.scrollTo({ left: el.offsetLeft - (r.clientWidth - el.offsetWidth) / 2, behavior: 'smooth' });
+  }, [index, items]);
   const go = (d) => {
     sfx.tick();
     onIndex((index + d + items.length) % items.length);
@@ -66,7 +73,7 @@ export default function Lightbox({ items, index, onClose: close, onIndex }) {
     <AnimatePresence>
       {open && (
         <motion.div
-          className="lb"
+          className={`lb${strip ? ' has-strip' : ''}`}
           role="dialog"
           aria-modal="true"
           aria-label="Foto"
@@ -104,6 +111,15 @@ export default function Lightbox({ items, index, onClose: close, onIndex }) {
               </figcaption>
             )}
           </motion.figure>
+          {strip && items.length > 1 && (
+            <div className="lb-strip" ref={row} onClick={(e) => e.stopPropagation()} onTouchStart={(e) => e.stopPropagation()} onTouchEnd={(e) => e.stopPropagation()} data-lenis-prevent>
+              {items.map((p, k) => (
+                <button key={p.id} className={k === index ? 'is-on' : ''} aria-label={p.caption} aria-current={k === index} onClick={() => { sfx.tick(); onIndex(k); }}>
+                  <img src={p.thumb || p.url} alt="" decoding="async" />
+                </button>
+              ))}
+            </div>
+          )}
           {items.length > 1 && (
             <>
               <button className="lb-nav prev" onClick={(e) => (e.stopPropagation(), go(-1))} aria-label="Sebelumnya">←</button>
