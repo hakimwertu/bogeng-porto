@@ -7,6 +7,13 @@ export const DESAIN = [
     "title": "Touring 3 · Desain sablon",
     "items": [
       {
+        "id": "sablon-0",
+        "url": "/cases/desain-grafis/img/touring-sablon-touring-3-ilg.webp",
+        "thumb": "/cases/desain-grafis/img/t/touring-sablon-touring-3-ilg.webp",
+        "name": "Touring 3 ILG",
+        "caption": "Touring 3 · Desain sablon · Touring 3 ILG"
+      },
+      {
         "id": "sablon-1",
         "url": "/cases/desain-grafis/img/touring-sablon-ombak.webp",
         "thumb": "/cases/desain-grafis/img/t/touring-sablon-ombak.webp",
@@ -96,6 +103,13 @@ export const DESAIN = [
     "key": "mockup",
     "title": "Touring 3 · Mockup kaos",
     "items": [
+      {
+        "id": "mockup-00",
+        "url": "/cases/desain-grafis/img/touring-mockup-touring-3-ilg.webp",
+        "thumb": "/cases/desain-grafis/img/t/touring-mockup-touring-3-ilg.webp",
+        "name": "Touring 3 ILG",
+        "caption": "Touring 3 · Mockup kaos · Touring 3 ILG"
+      },
       {
         "id": "mockup-0",
         "url": "/cases/desain-grafis/img/touring-mockup-depan-belakang.webp",
@@ -498,6 +512,34 @@ export const DESAIN = [
         "thumb": "/cases/desain-grafis/img/t/touring-spanduk-touring-ramai.webp",
         "name": "Touring Ramai",
         "caption": "Touring 3 · Spanduk · Touring Ramai"
+      },
+      {
+        "id": "spanduk-7",
+        "url": "/cases/desain-grafis/img/touring-spanduk-neon-ungu.webp",
+        "thumb": "/cases/desain-grafis/img/t/touring-spanduk-neon-ungu.webp",
+        "name": "Neon ungu",
+        "caption": "Touring 3 · Spanduk · Neon ungu"
+      },
+      {
+        "id": "spanduk-8",
+        "url": "/cases/desain-grafis/img/touring-spanduk-jelajah-bersama.webp",
+        "thumb": "/cases/desain-grafis/img/t/touring-spanduk-jelajah-bersama.webp",
+        "name": "Jelajah bersama",
+        "caption": "Touring 3 · Spanduk · Jelajah bersama"
+      },
+      {
+        "id": "spanduk-9",
+        "url": "/cases/desain-grafis/img/touring-spanduk-pahawang.webp",
+        "thumb": "/cases/desain-grafis/img/t/touring-spanduk-pahawang.webp",
+        "name": "Pahawang",
+        "caption": "Touring 3 · Spanduk · Pahawang"
+      },
+      {
+        "id": "spanduk-10",
+        "url": "/cases/desain-grafis/img/touring-spanduk-tiga-destinasi.webp",
+        "thumb": "/cases/desain-grafis/img/t/touring-spanduk-tiga-destinasi.webp",
+        "name": "Tiga destinasi",
+        "caption": "Touring 3 · Spanduk · Tiga destinasi"
       }
     ]
   },

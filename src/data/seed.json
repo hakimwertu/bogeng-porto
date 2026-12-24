@@ -128,7 +128,7 @@
       "id": "seed-myaspri-customer",
       "slug": "myaspri-customer",
       "title": "MyAspri Customer",
-      "description": "Aplikasi untuk memesan 14 jasa rumah tangga, dari cuci setrika sampai bodyguard. Saya merancang alur pemesanan dan 502 layarnya dalam satu design system.",
+      "description": "Aplikasi untuk memesan 14 jasa rumah tangga, dari cuci setrika sampai bodyguard. Saya merancang alur pemesanan dan 502 layarnya dalam satu design system, lalu dua tema musiman: Natal dan Tahun Baru.",
       "date": "2026-11-09",
       "tags": [
         "Proyek nyata",
@@ -486,7 +486,7 @@
       ],
       "group": "magang",
       "when": "Magang 2026",
-      "role": "Desainer grafis: 118 desain & mockup dalam 10 seri"
+      "role": "Desainer grafis: 124 desain & mockup dalam 10 seri"
     },
     {
       "id": "seed-sistem-sekolah",
@@ -564,7 +564,7 @@
     {
       "id": "seed-album-desain",
       "title": "Desain Grafis",
-      "description": "118 desain dan mockup selama magang dalam 10 seri: kaos, kartu nomor, dan spanduk Touring 3, paper bag yang sudah dicetak, seragam mitra, flyer, dan sertifikat.",
+      "description": "124 desain dan mockup selama magang dalam 10 seri: kaos, kartu nomor, dan spanduk Touring 3, paper bag yang sudah dicetak, seragam mitra, flyer, dan sertifikat.",
       "date": "",
       "cover_url": "/cases/desain-grafis/img/bag-paper-bag-mockup-myaspri-x-aspripay.webp",
       "sort": 2.5
@@ -902,8 +902,8 @@
     {
       "id": "p-tr-1",
       "album_id": "seed-album-desain",
-      "url": "/cases/desain-grafis/img/touring-mockup-depan-belakang.webp",
-      "caption": "Mockup kaos Touring 3 · Depan dan belakang · PT Indonesia Lestari Group",
+      "url": "/cases/desain-grafis/img/touring-mockup-touring-3-ilg.webp",
+      "caption": "Mockup kaos Touring 3 · Touring 3 ILG · PT Indonesia Lestari Group",
       "date": "",
       "sort": 1
     },
