@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MyAspri · Studi kasus</title>
+<link rel="stylesheet" href="../_shared/layar/hidup.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&family=JetBrains+Mono:wght@500;600&display=swap">
 <style>
 /* Layout: cinematic intro, then a scroll story about one product. Live canvas background, sticky phone stage, interactive service explorer. Maroon is the only accent. */
@@ -558,6 +559,17 @@ footer{padding-block:28px;font-size:13px;color:var(--muted);position:relative;z-
       <figure><div class="phone"><img data-t="biasa" src="img/co-jadwal.webp" alt="Pilih jadwal, tampilan biasa" loading="lazy"><img class="wn on" data-t="natal" src="img/wn-natal-jadwal.webp" alt="Pilih jadwal, tema Natal" loading="lazy"><img class="wn" data-t="tb" src="img/wn-tb-jadwal.webp" alt="Pilih jadwal, tema Tahun Baru" loading="lazy"></div><figcaption>Pilih jadwal</figcaption></figure>
       <figure><div class="phone"><img data-t="biasa" src="img/co-berhasil.webp" alt="Pembayaran berhasil, tampilan biasa" loading="lazy"><img class="wn on" data-t="natal" src="img/wn-natal-berhasil.webp" alt="Pembayaran berhasil, tema Natal" loading="lazy"><img class="wn" data-t="tb" src="img/wn-tb-berhasil.webp" alt="Pembayaran berhasil, tema Tahun Baru" loading="lazy"></div><figcaption>Pembayaran berhasil</figcaption></figure>
     </div>
+    <div class="lv" data-src="musiman/" data-awal="beranda" data-judul="Layar MyAspri Customer tema musiman" data-awal-tema="natal" style="--lv-f:var(--f-body);--lv-s:var(--surface);--lv-a:var(--maroon);--lv-m:var(--muted);--lv-d:#6A090C;margin-top:56px">
+    <div>
+      <h3 class="sub3" style="margin:0">Coba langsung layarnya</h3>
+      <p class="lead" style="margin:10px 0 0">Ini layar yang berjalan di halaman, lengkap dengan animasinya. Ketuk dan gulir seperti di HP.</p>
+      <div class="tm-seg" style="margin-top:22px" role="group" aria-label="Pilih tema layar hidup"><button type="button" data-tema="natal" aria-pressed="true">Natal</button><button type="button" data-tema="tb" aria-pressed="false">Tahun Baru</button></div>
+      <div class="lv-tabs" role="group" aria-label="Pilih layar"><button type="button" data-k="splash" data-c="Hiasan bergerak pelan di belakang logo." aria-pressed="false">Splash</button><button type="button" data-k="beranda" data-c="Semua layanan tetap di tempatnya. Gulir layarnya untuk melihat isinya." aria-pressed="false">Beranda</button><button type="button" data-k="promo" data-c="Voucher dan promo memakai warna tema yang sama." aria-pressed="false">Promo</button><button type="button" data-k="jadwal" data-c="Pilih hari, jam, dan menit kedatangan mitra." aria-pressed="false">Pilih jadwal</button><button type="button" data-k="berhasil" data-c="Tanda bayar berhasil muncul bersama hiasan temanya." aria-pressed="false">Berhasil</button></div>
+      <p class="lv-cap" aria-live="polite"></p>
+      <div class="lv-act"><button type="button" data-ulang>Ulangi animasi</button><a href="musiman/index.html" target="_blank" rel="noopener">Buka layar penuh</a></div>
+    </div>
+    <div class="lv-hp"><div class="lv-sc"></div></div>
+  </div>
     <h3 class="sub3 rv" style="margin-top:56px">Kampanye Winter Edition</h3>
     <p class="lead rv d1">Poster feed, poster story, dan tiga banner dalam aplikasi memakai salju, warna, dan ikon yang sama dengan temanya.</p>
     <div class="tm-kam">
@@ -874,7 +886,8 @@ document.addEventListener('fullscreenchange',function(){toast(document.fullscree
 
 <script>(()=>{const f=document.querySelector('#prototipe iframe');if(!f)return;const go=()=>{if(f.src.endsWith('about:blank')&&innerWidth>900)f.src=f.dataset.src;};new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){go();o.disconnect();}},{rootMargin:'600px'}).observe(f);})();</script>
 <script>(()=>{const s=document.getElementById('tmSeg'),r=document.getElementById('tmRow'),c=document.getElementById('tmCap');if(!s)return;
-const T={biasa:'<b>Tampilan sehari-hari.</b> Merah maroon polos, tanpa hiasan.',natal:'<b>Natal.</b> Lampu gantung, kereta Santa, manusia salju, dan tile layanan yang tertutup salju. Maroon beralih ke biru malam.',tb:'<b>Tahun Baru.</b> Kembang api dan percikan emas menggantikan hiasan Natal. Salju dan warna malamnya tetap.'};
+const T={biasa:'<b>Tampilan sehari-hari.</b> Merah maroon polos, tanpa hiasan.',natal:'<b>Natal.</b> Lampu gantung, kereta Santa, manusia salju, dan tile layanan yang tertutup salju. Maroon beralih ke biru malam.',tb:'<b>Tahun Baru.</b> Kembang api dan konfeti emas menggantikan salju dan hiasan Natal. Warna malamnya tetap.'};
 const go=t=>{s.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));r.querySelectorAll('img').forEach(i=>i.classList.toggle('on',i.dataset.t===t));r.classList.toggle('musim',t!=='biasa');c.innerHTML=T[t]};
 s.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.t)});go('natal')})();</script>
+<script src="../_shared/layar/hidup.js" defer></script>
 </html>

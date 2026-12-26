@@ -494,6 +494,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   .mw>span{transform:none}
 }
 </style>
+<link rel="stylesheet" href="../_shared/layar/hidup.css">
 </head>
 <body class="lock">
 <canvas id="bg" aria-hidden="true"></canvas>
@@ -529,7 +530,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <a class="pillx me" href="#mulai" aria-label="Ke awal halaman"><span><b>MyAspri Mitra</b><small>Studi kasus UI/UX</small></span></a>
     <nav class="pillx nav" id="nav" aria-label="Navigasi bagian">
       <span class="ind" id="ind" aria-hidden="true"></span>
-      <a href="#redesain">Redesain</a><a href="#fitur">Fitur</a><a href="#alur">Alur</a><a href="#proses">Proses</a><a href="#ikon">Ikon</a>
+      <a href="#redesain">Redesain</a><a href="#fitur">Fitur</a><a href="#alur">Alur</a><a href="#proses">Proses</a><a href="#ikon">Ikon</a><a href="#tahun-baru">Tahun Baru</a>
     </nav>
     <div class="pillx ctl">
       <button class="tbtn" id="snd" type="button" aria-pressed="true" aria-label="Bisukan suara"><span id="sndI">🔊</span><span class="lbl" id="sndL">Bisu</span></button>
@@ -768,6 +769,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       </div>
     </div>
     <div class="ph thph" data-r><div class="sc"><div class="isl"></div><img id="thA" alt="Layar tema"><div class="wipe" id="thW"><img id="thB" alt=""></div></div></div>
+  </div>
+</section>
+
+<!-- ============ TEMA TAHUN BARU ============ -->
+<section id="tahun-baru">
+  <div class="wrap" style="display:block"><div class="lv" data-src="tahun-baru/" data-awal="splash" data-judul="Layar MyAspri Mitra tema Tahun Baru" style="--lv-f:var(--f-b);--lv-s:var(--card);--lv-a:#8E1418;--lv-m:var(--ink2);--lv-d:#4A1540">
+    <div>
+      <span class="eyebrow" data-r>Tema Tahun Baru 2027</span>
+      <h2 data-words>Kotanya berpesta, <em>alur kerjanya tetap.</em></h2>
+      <p class="lead" data-r>Saya merancang versi Tahun Baru untuk 262 layar MyAspri Mitra, dengan lampion, kembang api, dan kurir yang melintas di depan kota. Layarnya berjalan langsung, silakan diketuk.</p>
+      <div class="lv-tabs" role="group" aria-label="Pilih layar"><button type="button" data-k="splash" data-c="Lampion naik, kembang api mekar, dan kota menyala di kaki layar." aria-pressed="false">Splash</button><button type="button" data-k="masuk" data-c="Suasana kota tetap ada di atas, sedangkan isian masuk tetap bersih." aria-pressed="false">Masuk</button><button type="button" data-k="beranda" data-c="Hitung mundur ke 2027. Ketuk stripnya untuk menyalakan kembang api, atau nyalakan status online." aria-pressed="false">Beranda</button><button type="button" data-k="peta" data-c="Mitra yang online mencari pesanan di sekitarnya. Ketuk Lihat 1 tawaran baru." aria-pressed="false">Live</button><button type="button" data-k="tawaran" data-c="Geser tombolnya ke kanan untuk menerima pesanan. Kembang api meledak saat tawaran diterima." aria-pressed="false">Tawaran</button><button type="button" data-k="menuju" data-c="Lanjutkan sampai tiba di lokasi, bekerja, dan memasukkan kode penyelesaian." aria-pressed="false">Menuju lokasi</button><button type="button" data-k="selesai" data-c="Konfeti turun saat pendapatan masuk ke saldo." aria-pressed="false">Selesai</button><button type="button" data-k="siap-cair" data-c="Target mingguan tercapai. Ketuk Klaim untuk mencairkan bonusnya." aria-pressed="false">Bonus</button></div>
+      <p class="lv-cap" aria-live="polite"></p>
+      <div class="lv-act"><button type="button" data-ulang>Ulangi animasi</button><a href="tahun-baru/index.html" target="_blank" rel="noopener">Buka layar penuh</a></div>
+    </div>
+    <div class="lv-hp"><div class="lv-sc"></div></div>
+  </div>
   </div>
 </section>
 
@@ -1252,5 +1269,6 @@ $('#copyMail').onclick=()=>{const m=$('#mail').textContent;(navigator.clipboard?
 onScroll();
 })();
 </script>
+<script src="../_shared/layar/hidup.js" defer></script>
 </body>
 </html>

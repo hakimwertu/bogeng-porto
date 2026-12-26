@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<script>if(!/(\/|\.html)$/.test(location.pathname))location.replace(location.pathname+"/"+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>MyAspri Mitra · Tema Tahun Baru</title>
+<style>
+@font-face{font-family:'Nunito Sans';font-weight:200 1000;font-display:swap;src:url(../../_shared/layar/nunito-sans.woff2)}
+html,body{margin:0;height:100%;overflow:hidden;background:#141013;-webkit-text-size-adjust:100%}
+#panggung{position:absolute;left:50%;top:0;width:360px;height:800px;transform-origin:0 0;overflow:hidden;background:#fff}
+#layar{width:360px;height:800px;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;}
+#layar::-webkit-scrollbar{display:none}
+#panggung.ganti #layar{animation:masuk .28s ease both}
+@keyframes masuk{from{opacity:.6}to{opacity:1}}
+#info{position:absolute;z-index:99;left:14px;right:14px;top:40px;padding:10px 34px 10px 13px;border-radius:10px;background:#1d1315;color:#fff;font:600 12.5px/1.4 system-ui,sans-serif;opacity:0;transform:translateY(-14px);transition:opacity .25s,transform .25s;pointer-events:none}
+#info.on{opacity:1;transform:none;pointer-events:auto}
+#info button{position:absolute;right:4px;top:3px;width:30px;height:30px;border:0;background:none;color:#fff;font-size:17px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#panggung.ganti #layar{animation:none}}
+</style>
+<style id="gaya"></style>
+
+<script src="../../_shared/layar/preact.min.js"></script>
+<script src="../../_shared/layar/mesin.js"></script>
+</head>
+<body>
+<div id="panggung"><div id="layar"></div><div id="info" role="status"><span></span><button type="button" aria-label="Tutup">×</button></div></div>
+<script>
+const PETA={"splash": ["TB_A01_Splash"], "onboarding": ["TB_A02_Onboarding"], "masuk": ["TB_A03_Login"], "beranda": ["TB_B01_BerandaOffline"], "online": ["TB_B02_BerandaOnline"], "notifikasi": ["TB_B03_Notifikasi"], "live": ["TB_B04_LiveOffline"], "peta": ["TB_B05_LivePeta"], "daftar": ["TB_B06_LiveDaftar"], "tawaran": ["TB_C01_OrderMasuk"], "detail": ["TB_C03_DetailTugas"], "berangkat": ["TB_C04_KonfirmasiBerangkat"], "menuju": ["TB_C05_MenujuLokasi"], "sampai": ["TB_C11_KonfirmasiSampai"], "bekerja": ["TB_C07_SedangBekerja"], "kode": ["TB_C08_KodeSelesai"], "selesai": ["TB_C09_PekerjaanSelesai"], "penilaian": ["TB_C10_PenilaianTerkirim"], "pesanan": ["TB_D01_Pesanan"], "chat": ["TB_E01_Chat"], "dompet": ["TB_F01_Dompet"], "tarik": ["TB_F06_TarikDana"], "diproses": ["TB_F08_TarikDiproses"], "bonus": ["TB_K01_BonusMingguan"], "siap-cair": ["TB_K04_MingguanSiapCair"], "klaim": ["TB_K05_KlaimMingguanSheet"], "diklaim": ["TB_K06_MingguanDiklaim"], "profil": ["TB_G01_Profil"]},BAGIAN={"TB_A01_Splash": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_A02_Onboarding": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_A03_Login": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_B01_BerandaOffline": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_B02_BerandaOnline": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_B03_Notifikasi": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_B04_LiveOffline": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_B05_LivePeta": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_B06_LiveDaftar": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C01_OrderMasuk": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C03_DetailTugas": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C04_KonfirmasiBerangkat": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C05_MenujuLokasi": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C11_KonfirmasiSampai": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C07_SedangBekerja": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C08_KodeSelesai": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C09_PekerjaanSelesai": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_C10_PenilaianTerkirim": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_D01_Pesanan": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_E01_Chat": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_F01_Dompet": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_F06_TarikDana": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_F08_TarikDiproses": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_K01_BonusMingguan": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_K04_MingguanSiapCair": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_K05_KlaimMingguanSheet": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_K06_MingguanDiklaim": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"], "TB_G01_Profil": ["TB_Kota", "TB_Kurir", "TB_Lampion", "TB_Petasan"]},AWAL="splash";
+const $=(i)=>document.getElementById(i),P=$('panggung'),W=$('layar'),I=$('info');
+const ukur=()=>{const s=Math.min(innerWidth/360,innerHeight/800);P.style.transform=`translate(${-180*s}px,${Math.max(0,(innerHeight-800*s)/2)}px) scale(${s})`};
+addEventListener('resize',ukur);ukur();
+let t;const beri=(x)=>{I.firstChild.textContent=x;I.classList.add('on');clearTimeout(t);t=setTimeout(()=>I.classList.remove('on'),2600)};
+I.lastChild.onclick=()=>I.classList.remove('on');
+const muat={};const ambil=(n)=>muat[n]??=new Promise((ok,no)=>{const s=document.createElement('script');s.src=`layar/${n}.js`;s.onload=ok;s.onerror=no;document.head.append(s)});
+let kini='';
+async function buka(k,rute){
+  const [n,p]=PETA[k];await Promise.all([n,...(BAGIAN[n]||[])].map(ambil));
+  kosongkan(W);
+  $('gaya').textContent=[n,...(BAGIAN[n]||[])].map((x)=>LAYAR[x].css).join('\n').replace(/(^|\})\s*body\s*\{[^}]*\}/g,'$1');
+  W.scrollTop=0;P.classList.remove('ganti');void P.offsetWidth;P.classList.add('ganti');
+  tampil(n,{...(p||{}),onNav:lewat},W);kini=k;
+  if(!rute)history.replaceState(null,'','#'+k);
+  if(parent!==self)parent.postMessage({layar:k},location.origin);
+}
+const ALIH={"TB_B08_SaldoKurangSheet": "online"};
+const cari=(n)=>ALIH[n]||Object.keys(PETA).find((k)=>PETA[k][0]===n);
+const tiada=()=>beri('Layar ini belum ikut di demo.');
+function lewat(a){const [n,q]=String(a).split('?'),s=new URLSearchParams(q||'').get('screen');
+  const k=Object.keys(PETA).find((k)=>PETA[k][0].slice(3)===n.slice(2)&&(!s||(PETA[k][1]||{}).screen===s)&&(k.split('-')[0]===kini.split('-')[0]));k?buka(k):tiada()}
+document.addEventListener('click',(e)=>{const a=e.target.closest('a[href]');if(!a)return;const m=/([\w]+)\.dc\.html/.exec(a.getAttribute('href'));e.preventDefault();if(!m)return;const k=cari(m[1]);k?buka(k):tiada()});
+addEventListener('message',(e)=>{if(e.origin===location.origin&&e.data&&PETA[e.data.buka]&&(e.data.buka!==kini||e.data.ulang))buka(e.data.buka)});
+buka(PETA[location.hash.slice(1)]?location.hash.slice(1):AWAL);
+</script>
+</body>
+</html>

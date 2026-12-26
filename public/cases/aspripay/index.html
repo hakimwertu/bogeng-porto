@@ -1,6 +1,7 @@
 <!doctype html>
 <meta charset="utf-8">
 <title>AspriPay · Studi kasus</title>
+<link rel="stylesheet" href="../_shared/layar/hidup.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
@@ -430,7 +431,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="wrapbar"><div class="bar">
     <a class="me" href="#mulai" aria-label="Ke awal halaman"><span><b>AspriPay</b><small>Studi kasus UI/UX</small></span></a>
     <nav class="nav" aria-label="Bagian">
-      <a href="#redesain">Redesain</a><a href="#layanan">Layanan</a><a href="#alur">Alur</a><a href="#proses">Proses</a><a href="#ikon">Ikon</a>
+      <a href="#redesain">Redesain</a><a href="#layanan">Layanan</a><a href="#alur">Alur</a><a href="#proses">Proses</a><a href="#ikon">Ikon</a><a href="#tahun-baru">Tahun Baru</a>
     </nav>
     <div class="tools">
       <button class="tbtn" id="snd" type="button" aria-pressed="true"><span id="sndI">🔊</span><span class="lbl" id="sndL">Suara</span></button>
@@ -638,6 +639,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       </div>
     </div>
     <div class="ph" data-r><div class="sc"><div class="isl"></div><img loading="lazy" decoding="async" id="thImgL" data-p="Main" src="img/x/91892044cb8c.webp" alt="Tema terang"><img loading="lazy" decoding="async" id="thImgD" class="dk" src="img/x/fe273c4aab95.webp" alt="Tema gelap"></div></div>
+  </div>
+</section>
+
+<!-- TEMA TAHUN BARU -->
+<section id="tahun-baru">
+  <div class="wrap" style="display:block"><div class="lv" data-src="tahun-baru/" data-awal="splash" data-judul="Layar AspriPay tema Tahun Baru" style="--lv-f:var(--f-body);--lv-s:var(--surface);--lv-a:#741B2B;--lv-m:var(--muted);--lv-d:#741B2B">
+    <div>
+      <span class="eyebrow" data-r>Tema Tahun Baru 2027</span>
+      <h2 class="h2 split" data-split style="margin:16px 0 18px">Detik pergantian, <em>di dalam dompet.</em></h2>
+      <p class="lead" data-r style="margin-bottom:0">Saya merancang tema Tahun Baru untuk 123 layar AspriPay, lengkap dengan animasinya. Ukuran, jarak, dan urutan komponennya tidak berubah. Layarnya berjalan langsung, silakan diketuk.</p>
+      <div class="lv-tabs" role="group" aria-label="Pilih layar"><button type="button" data-k="splash" data-c="Jarum jam bergerak ke pukul 12. Tepat di sana, angka 26 berputar jadi 27 dan kembang api menyala." aria-pressed="false">Splash</button><button type="button" data-k="onboarding" data-c="Jam, pita, dan konfeti emas mengelilingi ilustrasi. Ketuk Lanjut untuk pindah halaman." aria-pressed="false">Onboarding</button><button type="button" data-k="masuk" data-c="Hiasannya sengaja paling sedikit di sini, supaya isian tetap jadi pusat perhatian." aria-pressed="false">Masuk</button><button type="button" data-k="beranda" data-c="Ucapan tahun baru turun dari atas dan bisa ditutup. Jamnya hidup di dalam kartu saldo." aria-pressed="false">Beranda</button><button type="button" data-k="qris" data-c="Isi nominalnya, lalu ketuk Lanjut bayar." aria-pressed="false">Bayar QRIS</button><button type="button" data-k="konfirmasi" data-c="Ketuk Bayar dan isi 6 angka PIN bebas. Konfeti muncul setelah pembayaran berhasil." aria-pressed="false">Konfirmasi</button><button type="button" data-k="riwayat" data-c="Layar yang berisi data hanya memakai hiasan tipis, jadi angkanya tetap mudah dibaca." aria-pressed="false">Riwayat</button></div>
+      <p class="lv-cap" aria-live="polite"></p>
+      <div class="lv-act"><button type="button" data-ulang>Ulangi animasi</button><a href="tahun-baru/index.html" target="_blank" rel="noopener">Buka layar penuh</a></div>
+    </div>
+    <div class="lv-hp"><div class="lv-sc"></div></div>
+  </div>
   </div>
 </section>
 
@@ -982,3 +999,4 @@ const fg=$('#fgImg');fg.addEventListener('pointermove',e=>{const r=fg.getBoundin
 $('#copyMail').addEventListener('click',()=>{const m='';const ok=()=>{toast('Email disalin');SFX.chime(.12)};const fb=()=>{const r=document.createRange();r.selectNodeContents($('#mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Email sudah dipilih, salin dengan Ctrl/Cmd + C')};try{navigator.clipboard.writeText(m).then(ok,fb)}catch(e){fb()}});
 })();
 </script>
+<script src="../_shared/layar/hidup.js" defer></script>
